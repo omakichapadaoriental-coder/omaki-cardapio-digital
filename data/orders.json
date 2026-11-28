@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4313",
+      "createdAt": "2026-11-28T22:32:26.904Z",
+      "customerName": "Cristiane da Paixão Fraga",
+      "customerPhone": "62998615605",
+      "deliveryType": "delivery",
+      "address": "Rua 12 de dezembro. S/N, Quadra 61 lote 01 — Paraisinho",
+      "neighborhood": "Paraisinho",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3398",
       "createdAt": "2026-11-28T22:22:33.686Z",
       "customerName": "Luanna Barbosa Fiuza",
@@ -1979,17 +2001,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6372",
-      "createdAt": "2026-11-28T22:32:25.474Z",
-      "sessionId": "sess_1795905144633",
-      "customerName": "Cristiane da Paixão Fraga",
-      "customerPhone": "62998615605",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-3512",
       "createdAt": "2026-11-23T22:24:27.131Z",
       "sessionId": "sess_1795472666169",
@@ -2089,5 +2100,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-28T22:32:25.474Z"
+  "lastUpdated": "2026-11-28T22:32:26.904Z"
 }
