@@ -1,6 +1,58 @@
 {
   "orders": [
     {
+      "id": "OMK-3398",
+      "createdAt": "2026-11-28T22:22:33.686Z",
+      "customerName": "Luanna Barbosa Fiuza",
+      "customerPhone": "62982046769",
+      "deliveryType": "delivery",
+      "address": "rua josé operario, s/n — paraisinho centro",
+      "neighborhood": "paraisinho centro",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 209.60000000000002,
+      "total": 211.60000000000002,
+      "notes": "na porta do hospital",
+      "items": [
+        {
+          "name": "[#108] Monte seu Poke (300g) • Poke Tártare de salmão com Philadelphia",
+          "qty": 1,
+          "price": 65.9,
+          "option": null
+        },
+        {
+          "name": "[#005] Guioza",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        },
+        {
+          "name": "[#161] Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        },
+        {
+          "name": "[#055] Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake",
+          "qty": 1,
+          "price": 47.9,
+          "option": null
+        },
+        {
+          "name": "[#076] Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1186",
       "createdAt": "2026-11-28T00:01:13.353Z",
       "customerName": "Leticia Albuquerque",
@@ -1927,17 +1979,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-1050",
-      "createdAt": "2026-11-28T22:22:08.384Z",
-      "sessionId": "sess_1795904525948",
-      "customerName": "Luanna Barbosa Fiuza",
-      "customerPhone": "62982046769",
-      "subtotal": 209.60000000000002,
-      "itemsCount": 6,
-      "itemsSummary": "1x Monte seu Poke (300g) • Poke Tártare de salmão com Philadelphia, 1x Guioza, 1x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml, 1x Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake, 1x Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-3512",
       "createdAt": "2026-11-23T22:24:27.131Z",
       "sessionId": "sess_1795472666169",
@@ -2037,5 +2078,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-28T22:22:08.384Z"
+  "lastUpdated": "2026-11-28T22:22:33.686Z"
 }
