@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-5409",
+      "createdAt": "2026-11-29T23:59:40.208Z",
+      "customerName": "Edson lima bandeira",
+      "customerPhone": "73999879626",
+      "deliveryType": "delivery",
+      "address": "Setor Planalto, 14 — Paraisinho",
+      "neighborhood": "Paraisinho",
+      "paymentMethod": "Cartão de Débito",
+      "changeFor": "",
+      "subtotal": 230.70000000000002,
+      "total": 234.70000000000002,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#116] Combo Hot - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        },
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 1,
+          "price": 51.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9888",
       "createdAt": "2026-11-29T23:10:21.726Z",
       "customerName": "KATIELLY NASCIMENTO SOARES CARDOSO",
@@ -2117,17 +2151,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5480",
-      "createdAt": "2026-11-29T23:54:42.531Z",
-      "sessionId": "sess_1795996481068",
-      "customerName": "Edson lima bandeira",
-      "customerPhone": "73999879626",
-      "subtotal": 178.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Combo Hot - 30 Peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2260,5 +2283,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T23:54:42.531Z"
+  "lastUpdated": "2026-11-29T23:59:40.208Z"
 }
