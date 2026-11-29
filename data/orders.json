@@ -2117,6 +2117,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5480",
+      "createdAt": "2026-11-29T23:54:42.531Z",
+      "sessionId": "sess_1795996481068",
+      "customerName": "Edson lima bandeira",
+      "customerPhone": "73999879626",
+      "subtotal": 178.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Combo Hot - 30 Peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2249,5 +2260,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T23:10:21.726Z"
+  "lastUpdated": "2026-11-29T23:54:42.531Z"
 }
