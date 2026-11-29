@@ -2073,6 +2073,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6454",
+      "createdAt": "2026-11-29T22:07:32.145Z",
+      "sessionId": "sess_1795990051538",
+      "customerName": "Débora Fortes",
+      "customerPhone": "61991696165",
+      "subtotal": 70.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão, flor de sal, azeite trufado e limão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-3705",
       "createdAt": "2026-11-29T22:07:17.886Z",
       "sessionId": "sess_1795990036420",
@@ -2205,5 +2216,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T22:07:17.886Z"
+  "lastUpdated": "2026-11-29T22:07:32.145Z"
 }
