@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-9888",
+      "createdAt": "2026-11-29T23:10:21.726Z",
+      "customerName": "KATIELLY NASCIMENTO SOARES CARDOSO",
+      "customerPhone": "62999687881",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 51.9,
+      "total": 51.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 1,
+          "price": 51.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2606",
       "createdAt": "2026-11-29T22:08:43.689Z",
       "customerName": "Jaqueline Orlando",
@@ -2095,17 +2117,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-9561",
-      "createdAt": "2026-11-29T23:10:19.210Z",
-      "sessionId": "sess_1795993818041",
-      "customerName": "KATIELLY NASCIMENTO SOARES CARDOSO",
-      "customerPhone": "62999687881",
-      "subtotal": 51.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2238,5 +2249,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T23:10:19.210Z"
+  "lastUpdated": "2026-11-29T23:10:21.726Z"
 }
