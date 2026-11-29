@@ -2045,6 +2045,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5915",
+      "createdAt": "2026-11-29T21:15:38.524Z",
+      "sessionId": "sess_1795986937097",
+      "customerName": "LUIZ CARLOS V SILVA",
+      "customerPhone": "62996633382",
+      "subtotal": 88.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Gunkans • Gunkan Furikake, 1x Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-1161",
       "createdAt": "2026-11-29T00:51:23.701Z",
       "sessionId": "sess_1795913482919",
@@ -2166,5 +2177,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T20:55:15.200Z"
+  "lastUpdated": "2026-11-29T21:15:38.524Z"
 }
