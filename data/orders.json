@@ -2001,6 +2001,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-4538",
+      "createdAt": "2026-11-29T00:38:05.319Z",
+      "sessionId": "sess_1795912684502",
+      "customerName": "Fernanda Vargas da Cruz",
+      "customerPhone": "48991152883",
+      "subtotal": 93.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Gunkans • Gunkan Alho-poró, 1x Joy Ebi Fry • Joy Ebi Fry Couve Crispy, 1x Refrigerantes, Águas & Energético • Guaraná 350ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-3512",
       "createdAt": "2026-11-23T22:24:27.131Z",
       "sessionId": "sess_1795472666169",
@@ -2100,5 +2111,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-28T22:32:26.904Z"
+  "lastUpdated": "2026-11-29T00:38:05.319Z"
 }
