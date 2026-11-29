@@ -2001,6 +2001,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3969",
+      "createdAt": "2026-11-29T20:54:13.441Z",
+      "sessionId": "sess_1795985651978",
+      "customerName": "LUIZ CARLOS V SILVA",
+      "customerPhone": "62996633382",
+      "subtotal": 58.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Uramaki elegância do oriente",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-1161",
       "createdAt": "2026-11-29T00:51:23.701Z",
       "sessionId": "sess_1795913482919",
@@ -2122,5 +2133,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T00:51:23.701Z"
+  "lastUpdated": "2026-11-29T20:54:13.441Z"
 }
