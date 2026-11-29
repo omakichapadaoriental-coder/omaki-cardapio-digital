@@ -2095,6 +2095,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9561",
+      "createdAt": "2026-11-29T23:10:19.210Z",
+      "sessionId": "sess_1795993818041",
+      "customerName": "KATIELLY NASCIMENTO SOARES CARDOSO",
+      "customerPhone": "62999687881",
+      "subtotal": 51.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2227,5 +2238,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T22:08:43.689Z"
+  "lastUpdated": "2026-11-29T23:10:19.210Z"
 }
