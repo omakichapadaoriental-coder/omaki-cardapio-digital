@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2606",
+      "createdAt": "2026-11-29T22:08:43.689Z",
+      "customerName": "Jaqueline Orlando",
+      "customerPhone": "14998562569",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "Novo Horizonte",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 129.9,
+      "total": 133.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#115] Combo Salmão - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4073",
       "createdAt": "2026-11-29T21:15:48.613Z",
       "customerName": "LUIZ CARLOS V SILVA",
@@ -2084,17 +2106,6 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-3705",
-      "createdAt": "2026-11-29T22:07:17.886Z",
-      "sessionId": "sess_1795990036420",
-      "customerName": "Jaqueline Orlando",
-      "customerPhone": "14998562569",
-      "subtotal": 129.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Salmão - 30 Peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-1161",
       "createdAt": "2026-11-29T00:51:23.701Z",
       "sessionId": "sess_1795913482919",
@@ -2216,5 +2227,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T22:07:32.145Z"
+  "lastUpdated": "2026-11-29T22:08:43.689Z"
 }
