@@ -2151,6 +2151,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6009",
+      "createdAt": "2026-11-30T21:53:43.804Z",
+      "sessionId": "sess_1796075621710",
+      "customerName": "Izabelle Barros",
+      "customerPhone": "18997765679",
+      "subtotal": 104.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Uramakis Tradicionais • Uramaki Camarão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2283,5 +2294,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-29T23:59:40.208Z"
+  "lastUpdated": "2026-11-30T21:53:43.804Z"
 }
