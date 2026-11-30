@@ -2179,6 +2179,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8521",
+      "createdAt": "2026-11-30T22:21:52.835Z",
+      "sessionId": "sess_1796077312008",
+      "customerName": "Édson",
+      "customerPhone": "62999716116",
+      "subtotal": 181.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Hot - 30 Peças, 1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2311,5 +2322,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-30T21:53:47.965Z"
+  "lastUpdated": "2026-11-30T22:21:52.835Z"
 }
