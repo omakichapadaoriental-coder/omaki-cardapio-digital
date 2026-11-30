@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-8238",
+      "createdAt": "2026-11-30T21:53:47.965Z",
+      "customerName": "Izabelle Barros",
+      "customerPhone": "18997765679",
+      "deliveryType": "delivery",
+      "address": "Rua Arsenia de Faria, 90 , quadra 01, lote 10 — Centro",
+      "neighborhood": "Centro",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 104.8,
+      "total": 104.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#090] Uramakis Tradicionais • Uramaki Camarão",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5409",
       "createdAt": "2026-11-29T23:59:40.208Z",
       "customerName": "Edson lima bandeira",
@@ -2151,17 +2179,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6009",
-      "createdAt": "2026-11-30T21:53:43.804Z",
-      "sessionId": "sess_1796075621710",
-      "customerName": "Izabelle Barros",
-      "customerPhone": "18997765679",
-      "subtotal": 104.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Uramakis Tradicionais • Uramaki Camarão",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2294,5 +2311,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-30T21:53:43.804Z"
+  "lastUpdated": "2026-11-30T21:53:47.965Z"
 }
