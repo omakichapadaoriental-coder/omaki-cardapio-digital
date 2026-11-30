@@ -2229,6 +2229,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8169",
+      "createdAt": "2026-11-30T22:59:26.499Z",
+      "sessionId": "sess_1796079565857",
+      "customerName": "Ana Jessyca Fonseca",
+      "customerPhone": "62998298537",
+      "subtotal": 148.8,
+      "itemsCount": 4,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Supremo de salmão, cebolinha, tarê, alho-poró e gergelim, 1x Temakis Tradicionais & Especiais • Supremo de camarão, cebolinha, tarê, alho-poró e gergelim, 2x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2361,5 +2372,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-30T22:56:24.374Z"
+  "lastUpdated": "2026-11-30T22:59:26.499Z"
 }
