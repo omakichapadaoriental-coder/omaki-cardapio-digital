@@ -2341,6 +2341,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1684",
+      "createdAt": "2026-12-01T21:02:09.526Z",
+      "sessionId": "sess_1796158928560",
+      "customerName": "Júlia Paulino dos santos",
+      "customerPhone": "6298840173",
+      "subtotal": 426.3999999999999,
+      "itemsCount": 7,
+      "itemsSummary": "3x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Combo Omaki - 40 peças, 1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Hot Rolls • Hot Roll Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2473,5 +2484,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T01:03:10.997Z"
+  "lastUpdated": "2026-12-01T21:02:09.526Z"
 }
