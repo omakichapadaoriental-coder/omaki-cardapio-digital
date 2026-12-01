@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-9213",
+      "createdAt": "2026-12-01T23:04:41.619Z",
+      "customerName": "Pamela",
+      "customerPhone": "62998638003",
+      "deliveryType": "delivery",
+      "address": "Rua Domingos Ferreira quadra 20 lote 03, 03 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 131.7,
+      "total": 133.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#029] Gunkans • Gunkan Cebolinha",
+          "qty": 1,
+          "price": 38.9,
+          "option": null
+        },
+        {
+          "name": "[#056] Temakis Tradicionais & Especiais • Salmão e alho-poró",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
+          "qty": 1,
+          "price": 45.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4063",
       "createdAt": "2026-12-01T22:32:57.021Z",
       "customerName": "Maina Campos Pilomia",
@@ -2489,17 +2523,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6163",
-      "createdAt": "2026-12-01T23:04:36.149Z",
-      "sessionId": "sess_1796166275363",
-      "customerName": "Pamela",
-      "customerPhone": "62998638003",
-      "subtotal": 131.7,
-      "itemsCount": 3,
-      "itemsSummary": "1x Gunkans • Gunkan Cebolinha, 1x Temakis Tradicionais & Especiais • Salmão e alho-poró, 1x Uramakis Tradicionais • Uramaki Salmão",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2632,5 +2655,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T23:04:36.149Z"
+  "lastUpdated": "2026-12-01T23:04:41.619Z"
 }
