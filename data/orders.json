@@ -1,6 +1,58 @@
 {
   "orders": [
     {
+      "id": "OMK-6074",
+      "createdAt": "2026-12-01T21:10:17.808Z",
+      "customerName": "Júlia Paulino dos santos",
+      "customerPhone": "6298840173",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 546.1999999999999,
+      "total": 550.1999999999999,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 4,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        },
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 1,
+          "price": 51.9,
+          "option": null
+        },
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#065] Hot Rolls • Hot Roll Couve crispy",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7910",
       "createdAt": "2026-12-01T21:06:10.034Z",
       "customerName": "Júlia Paulino dos santos",
@@ -2525,5 +2577,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T21:06:10.034Z"
+  "lastUpdated": "2026-12-01T21:10:17.808Z"
 }
