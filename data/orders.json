@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4063",
+      "createdAt": "2026-12-01T22:32:57.021Z",
+      "customerName": "Maina Campos Pilomia",
+      "customerPhone": "61986180607",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 148.9,
+      "total": 151.9,
+      "notes": "Sem creme cheese, pq sou alérgica a lácteos.",
+      "items": [
+        {
+          "name": "[#057] Combo 1 - 25 peças",
+          "qty": 1,
+          "price": 141.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6656",
       "createdAt": "2026-12-01T22:16:40.965Z",
       "customerName": "Janice",
@@ -2467,17 +2489,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-9502",
-      "createdAt": "2026-12-01T22:32:10.638Z",
-      "sessionId": "sess_1796164329844",
-      "customerName": "Maina Campos Pilomia",
-      "customerPhone": "61986180607",
-      "subtotal": 141.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo 1 - 25 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2610,5 +2621,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T22:32:10.638Z"
+  "lastUpdated": "2026-12-01T22:32:57.021Z"
 }
