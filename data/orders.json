@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-1235",
+      "createdAt": "2026-12-01T01:03:10.997Z",
+      "customerName": "Ana Luiza Souza",
+      "customerPhone": "62982666706",
+      "deliveryType": "delivery",
+      "address": "Rua leozino Bernades, Qd 51 Lt 6, 00 — Monte Sinai",
+      "neighborhood": "Monte Sinai",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 107,
+      "total": 111,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#180] Combo do Guia - 30 peças",
+          "qty": 1,
+          "price": 107,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8595",
       "createdAt": "2026-12-01T00:06:38.504Z",
       "customerName": "Líliane dos Santos",
@@ -2319,17 +2341,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6154",
-      "createdAt": "2026-12-01T01:02:41.158Z",
-      "sessionId": "sess_1796086960302",
-      "customerName": "Ana Luiza Souza",
-      "customerPhone": "62982666706",
-      "subtotal": 107,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo do Guia - 30 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2462,5 +2473,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T01:02:41.158Z"
+  "lastUpdated": "2026-12-01T01:03:10.997Z"
 }
