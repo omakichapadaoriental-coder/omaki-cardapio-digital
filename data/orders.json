@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-9055",
+      "createdAt": "2026-12-01T00:00:29.611Z",
+      "customerName": "Pedro Henrique",
+      "customerPhone": "61992658503",
+      "deliveryType": "delivery",
+      "address": "Rua Leozino Bernardes, Casa 435 Quadra 46 Lote 13 — Novo Horizonte",
+      "neighborhood": "Novo Horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 175.9,
+      "total": 179.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        },
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1055",
       "createdAt": "2026-11-30T23:00:09.224Z",
       "customerName": "Ana Jessyca Fonseca",
@@ -2269,17 +2297,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6192",
-      "createdAt": "2026-12-01T00:00:27.489Z",
-      "sessionId": "sess_1796083226567",
-      "customerName": "Pedro Henrique",
-      "customerPhone": "61992658503",
-      "subtotal": 175.9,
-      "itemsCount": 2,
-      "itemsSummary": "1x Combo Chapada - 40 peças, 1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2412,5 +2429,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T00:00:27.489Z"
+  "lastUpdated": "2026-12-01T00:00:29.611Z"
 }
