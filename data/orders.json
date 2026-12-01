@@ -2269,6 +2269,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6192",
+      "createdAt": "2026-12-01T00:00:27.489Z",
+      "sessionId": "sess_1796083226567",
+      "customerName": "Pedro Henrique",
+      "customerPhone": "61992658503",
+      "subtotal": 175.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Chapada - 40 peças, 1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2401,5 +2412,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-11-30T23:00:09.224Z"
+  "lastUpdated": "2026-12-01T00:00:27.489Z"
 }
