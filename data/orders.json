@@ -2489,6 +2489,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6163",
+      "createdAt": "2026-12-01T23:04:36.149Z",
+      "sessionId": "sess_1796166275363",
+      "customerName": "Pamela",
+      "customerPhone": "62998638003",
+      "subtotal": 131.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Gunkans • Gunkan Cebolinha, 1x Temakis Tradicionais & Especiais • Salmão e alho-poró, 1x Uramakis Tradicionais • Uramaki Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2621,5 +2632,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T22:32:57.021Z"
+  "lastUpdated": "2026-12-01T23:04:36.149Z"
 }
