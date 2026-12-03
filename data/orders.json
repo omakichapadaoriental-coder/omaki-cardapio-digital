@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-9314",
+      "createdAt": "2026-12-03T22:02:12.725Z",
+      "customerName": "Stephanie",
+      "customerPhone": "62994860115",
+      "deliveryType": "delivery",
+      "address": "Av Ary valadao filho, 1032 — Paraisinho",
+      "neighborhood": "Paraisinho",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 166.6,
+      "total": 168.6,
+      "notes": "Tirar wasabi",
+      "items": [
+        {
+          "name": "[#066] Hot Rolls • Hot Roll Alho-poró",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#076] Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        },
+        {
+          "name": "[#090] Uramakis Tradicionais • Uramaki Camarão",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#104] Niguiris • Niguiri Tilápia com limão",
+          "qty": 1,
+          "price": 34.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5608",
       "createdAt": "2026-12-03T21:57:35.994Z",
       "customerName": "Lucas Augusto",
@@ -2557,17 +2597,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5794",
-      "createdAt": "2026-12-03T22:02:03.687Z",
-      "sessionId": "sess_1796335323237",
-      "customerName": "Stephanie",
-      "customerPhone": "62994860115",
-      "subtotal": 166.6,
-      "itemsCount": 4,
-      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá, 1x Uramakis Tradicionais • Uramaki Camarão, 1x Niguiris • Niguiri Tilápia com limão",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2700,5 +2729,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-03T22:02:03.687Z"
+  "lastUpdated": "2026-12-03T22:02:12.725Z"
 }
