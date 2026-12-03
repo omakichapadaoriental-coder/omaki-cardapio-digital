@@ -2625,6 +2625,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5700",
+      "createdAt": "2026-12-03T23:45:42.678Z",
+      "sessionId": "sess_1796341541614",
+      "customerName": "Roberta Souza Santos",
+      "customerPhone": "62981230724",
+      "subtotal": 156.9,
+      "itemsCount": 3,
+      "itemsSummary": "1x Combo Camarão - 30 Peças, 2x Refrigerantes, Águas & Energético • Guaraná 350ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2757,5 +2768,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-03T23:07:36.600Z"
+  "lastUpdated": "2026-12-03T23:45:42.678Z"
 }
