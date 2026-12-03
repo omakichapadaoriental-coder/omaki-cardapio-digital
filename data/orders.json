@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-3630",
+      "createdAt": "2026-12-03T23:45:52.185Z",
+      "customerName": "Roberta Souza Santos",
+      "customerPhone": "62981230724",
+      "deliveryType": "delivery",
+      "address": "Rua 28, Qd 54A Lt 11B — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 156.9,
+      "total": 160.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#112] Combo Camarão - 30 Peças",
+          "qty": 1,
+          "price": 144.9,
+          "option": null
+        },
+        {
+          "name": "[#163] Refrigerantes, Águas & Energético • Guaraná 350ml",
+          "qty": 2,
+          "price": 6,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8210",
       "createdAt": "2026-12-03T23:07:36.599Z",
       "customerName": "Lucas Augusto Gonçalo",
@@ -2625,17 +2653,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5700",
-      "createdAt": "2026-12-03T23:45:42.678Z",
-      "sessionId": "sess_1796341541614",
-      "customerName": "Roberta Souza Santos",
-      "customerPhone": "62981230724",
-      "subtotal": 156.9,
-      "itemsCount": 3,
-      "itemsSummary": "1x Combo Camarão - 30 Peças, 2x Refrigerantes, Águas & Energético • Guaraná 350ml",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2768,5 +2785,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-03T23:45:42.678Z"
+  "lastUpdated": "2026-12-03T23:45:52.185Z"
 }
