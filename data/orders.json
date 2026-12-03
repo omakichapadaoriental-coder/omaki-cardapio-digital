@@ -2557,6 +2557,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5794",
+      "createdAt": "2026-12-03T22:02:03.687Z",
+      "sessionId": "sess_1796335323237",
+      "customerName": "Stephanie",
+      "customerPhone": "62994860115",
+      "subtotal": 166.6,
+      "itemsCount": 4,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá, 1x Uramakis Tradicionais • Uramaki Camarão, 1x Niguiris • Niguiri Tilápia com limão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2689,5 +2700,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-03T21:57:35.994Z"
+  "lastUpdated": "2026-12-03T22:02:03.687Z"
 }
