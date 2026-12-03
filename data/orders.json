@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-5608",
+      "createdAt": "2026-12-03T21:57:35.994Z",
+      "customerName": "Lucas Augusto",
+      "customerPhone": "61999196929",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Dinheiro",
+      "changeFor": "",
+      "subtotal": 174.7,
+      "total": 176.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#019] Carpaccios Nobres • Carpaccio de Salmão Tradicional",
+          "qty": 1,
+          "price": 56.9,
+          "option": null
+        },
+        {
+          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#012] Ceviches Tradicionais • Ceviche tropical",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9213",
       "createdAt": "2026-12-01T23:04:41.619Z",
       "customerName": "Pamela",
@@ -2655,5 +2689,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-01T23:04:41.619Z"
+  "lastUpdated": "2026-12-03T21:57:35.994Z"
 }
