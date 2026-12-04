@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4578",
+      "createdAt": "2026-12-04T23:05:58.926Z",
+      "customerName": "Marcela Trotte",
+      "customerPhone": "24988962308",
+      "deliveryType": "delivery",
+      "address": "Alameda dos Cristais, Qd 3, Lt 6, chalé 3",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 132,
+      "total": 136,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3630",
       "createdAt": "2026-12-03T23:45:52.185Z",
       "customerName": "Roberta Souza Santos",
@@ -2653,17 +2675,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5624",
-      "createdAt": "2026-12-04T23:04:13.657Z",
-      "sessionId": "sess_1796425452799",
-      "customerName": "Marcela Trotte",
-      "customerPhone": "24988962308",
-      "subtotal": 132,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Omaki - 40 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2796,5 +2807,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-04T23:04:13.657Z"
+  "lastUpdated": "2026-12-04T23:05:58.926Z"
 }
