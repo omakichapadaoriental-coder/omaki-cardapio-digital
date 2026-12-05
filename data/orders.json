@@ -2675,6 +2675,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1501",
+      "createdAt": "2026-12-05T01:29:11.902Z",
+      "sessionId": "sess_1796434151099",
+      "customerName": "Jorge",
+      "customerPhone": "6892513079",
+      "subtotal": 290.9,
+      "itemsCount": 4,
+      "itemsSummary": "1x Combo Camarão - 30 Peças, 1x Combo Omaki - 40 peças, 2x Refrigerantes, Águas & Energético • Água Mineral com Gás 500ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2807,5 +2818,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-04T23:05:58.926Z"
+  "lastUpdated": "2026-12-05T01:29:11.902Z"
 }
