@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-1287",
+      "createdAt": "2026-12-05T01:29:59.097Z",
+      "customerName": "Jorge",
+      "customerPhone": "6892513079",
+      "deliveryType": "delivery",
+      "address": "Rua dos Angicos, Quadra 08 lote 20 — Cidade alta",
+      "neighborhood": "Cidade alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 290.9,
+      "total": 294.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#112] Combo Camarão - 30 Peças",
+          "qty": 1,
+          "price": 144.9,
+          "option": null
+        },
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        },
+        {
+          "name": "[#167] Refrigerantes, Águas & Energético • Água Mineral com Gás 500ml",
+          "qty": 2,
+          "price": 7,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4578",
       "createdAt": "2026-12-04T23:05:58.926Z",
       "customerName": "Marcela Trotte",
@@ -2675,17 +2709,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-1501",
-      "createdAt": "2026-12-05T01:29:11.902Z",
-      "sessionId": "sess_1796434151099",
-      "customerName": "Jorge",
-      "customerPhone": "6892513079",
-      "subtotal": 290.9,
-      "itemsCount": 4,
-      "itemsSummary": "1x Combo Camarão - 30 Peças, 1x Combo Omaki - 40 peças, 2x Refrigerantes, Águas & Energético • Água Mineral com Gás 500ml",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2818,5 +2841,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-05T01:29:11.902Z"
+  "lastUpdated": "2026-12-05T01:29:59.097Z"
 }
