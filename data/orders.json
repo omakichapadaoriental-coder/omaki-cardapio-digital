@@ -2819,14 +2819,14 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-5121",
-      "createdAt": "2026-11-12T02:10:09.521Z",
-      "sessionId": "sess_1794449408521",
-      "customerName": "helena",
+      "id": "ABN-8774",
+      "createdAt": "2026-12-05T23:27:54.046Z",
+      "sessionId": "sess_1796513270739",
+      "customerName": "HELENA BUCK MONTEVERDE",
       "customerPhone": "6294407392",
-      "subtotal": 45.9,
+      "subtotal": 57.9,
       "itemsCount": 1,
-      "itemsSummary": "1x Uramakis Tradicionais • Uramaki Salmão",
+      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
       "stepReached": "checkout"
     },
     {
@@ -2863,5 +2863,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-05T21:46:40.637Z"
+  "lastUpdated": "2026-12-05T23:27:54.046Z"
 }
