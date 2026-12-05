@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2647",
+      "createdAt": "2026-12-05T23:28:56.157Z",
+      "customerName": "HELENA BUCK MONTEVERDE",
+      "customerPhone": "6294407392",
+      "deliveryType": "delivery",
+      "address": "rua palipalam, 257 — centro",
+      "neighborhood": "centro",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 57.9,
+      "total": 59.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2608",
       "createdAt": "2026-12-05T21:46:40.637Z",
       "customerName": "Liliane Santos",
@@ -2819,17 +2841,6 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-8774",
-      "createdAt": "2026-12-05T23:27:54.046Z",
-      "sessionId": "sess_1796513270739",
-      "customerName": "HELENA BUCK MONTEVERDE",
-      "customerPhone": "6294407392",
-      "subtotal": 57.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-5647",
       "createdAt": "2026-11-07T22:16:02.585Z",
       "sessionId": "sess_1794089762322",
@@ -2863,5 +2874,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-05T23:27:54.046Z"
+  "lastUpdated": "2026-12-05T23:28:56.157Z"
 }
