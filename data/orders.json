@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2608",
+      "createdAt": "2026-12-05T21:46:40.637Z",
+      "customerName": "Liliane Santos",
+      "customerPhone": "62999884256",
+      "deliveryType": "delivery",
+      "address": "Rua da fraternidade qd 66 lote 6, Casa 2 — Paraizinho",
+      "neighborhood": "Paraizinho",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1287",
       "createdAt": "2026-12-05T01:29:59.097Z",
       "customerName": "Jorge",
@@ -2709,17 +2731,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-7077",
-      "createdAt": "2026-12-05T21:46:32.272Z",
-      "sessionId": "sess_1796507191475",
-      "customerName": "Liliane Santos",
-      "customerPhone": "62999884256",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2852,5 +2863,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-05T21:46:32.272Z"
+  "lastUpdated": "2026-12-05T21:46:40.637Z"
 }
