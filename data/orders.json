@@ -1,6 +1,52 @@
 {
   "orders": [
     {
+      "id": "OMK-8841",
+      "createdAt": "2026-12-06T23:12:52.413Z",
+      "customerName": "Ana Jessyca Fonseca",
+      "customerPhone": "62998298537",
+      "deliveryType": "delivery",
+      "address": "Rua Ilário Moura Qd 7 lote 10, 10 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 176.7,
+      "total": 178.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#063] Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#055] Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake",
+          "qty": 1,
+          "price": 47.9,
+          "option": null
+        },
+        {
+          "name": "[#044] Uramaki de salmão, com umeboshi e avocado",
+          "qty": 1,
+          "price": 56.9,
+          "option": null
+        },
+        {
+          "name": "[#164] Refrigerantes, Águas & Energético • Fanta 350ml",
+          "qty": 1,
+          "price": 6,
+          "option": null
+        },
+        {
+          "name": "[#161] Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2046",
       "createdAt": "2026-12-06T22:03:07.517Z",
       "customerName": "Silvana",
@@ -2915,17 +2961,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-8416",
-      "createdAt": "2026-12-06T23:12:32.498Z",
-      "sessionId": "sess_1796598751488",
-      "customerName": "Ana Jessyca Fonseca",
-      "customerPhone": "62998298537",
-      "subtotal": 176.7,
-      "itemsCount": 5,
-      "itemsSummary": "1x Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró, 1x Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake, 1x Uramaki de salmão, com umeboshi e avocado, 1x Refrigerantes, Águas & Energético • Fanta 350ml, 1x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3047,5 +3082,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T23:12:32.498Z"
+  "lastUpdated": "2026-12-06T23:12:52.413Z"
 }
