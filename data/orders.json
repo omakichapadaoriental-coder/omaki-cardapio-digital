@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-8140",
+      "createdAt": "2026-12-06T19:51:35.385Z",
+      "customerName": "Isabela de Souza Brito",
+      "customerPhone": "62996525925",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 56.9,
+      "total": 58.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#064] Hot Rolls • Hot Philadelphia sem arroz",
+          "qty": 1,
+          "price": 56.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1056",
       "createdAt": "2026-12-06T00:58:34.566Z",
       "customerName": "Otalibas Filho",
@@ -2815,17 +2837,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5996",
-      "createdAt": "2026-12-06T19:51:24.244Z",
-      "sessionId": "sess_1796586683446",
-      "customerName": "Isabela de Souza Brito",
-      "customerPhone": "62996525925",
-      "subtotal": 56.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Hot Rolls • Hot Philadelphia sem arroz",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2947,5 +2958,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T19:51:24.244Z"
+  "lastUpdated": "2026-12-06T19:51:35.385Z"
 }
