@@ -2915,6 +2915,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8416",
+      "createdAt": "2026-12-06T23:12:32.498Z",
+      "sessionId": "sess_1796598751488",
+      "customerName": "Ana Jessyca Fonseca",
+      "customerPhone": "62998298537",
+      "subtotal": 176.7,
+      "itemsCount": 5,
+      "itemsSummary": "1x Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró, 1x Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake, 1x Uramaki de salmão, com umeboshi e avocado, 1x Refrigerantes, Águas & Energético • Fanta 350ml, 1x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3036,5 +3047,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T22:03:07.517Z"
+  "lastUpdated": "2026-12-06T23:12:32.498Z"
 }
