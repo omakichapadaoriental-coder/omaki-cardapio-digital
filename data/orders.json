@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-7913",
+      "createdAt": "2026-12-06T00:57:04.559Z",
+      "customerName": "lucas augusto",
+      "customerPhone": "6199196929",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 176.7,
+      "total": 178.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#012] Ceviches Tradicionais • Ceviche tropical",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#018] Carpaccios Nobres • Carpaccio Salmão Trufado c/ Flor de Sal",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2647",
       "createdAt": "2026-12-05T23:28:56.157Z",
       "customerName": "HELENA BUCK MONTEVERDE",
@@ -2753,17 +2787,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-7217",
-      "createdAt": "2026-12-06T00:57:01.263Z",
-      "sessionId": "sess_1796518620342",
-      "customerName": "lucas augusto",
-      "customerPhone": "6199196929",
-      "subtotal": 176.7,
-      "itemsCount": 3,
-      "itemsSummary": "1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim, 1x Ceviches Tradicionais • Ceviche tropical, 1x Carpaccios Nobres • Carpaccio Salmão Trufado c/ Flor de Sal",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2885,5 +2908,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T00:57:01.263Z"
+  "lastUpdated": "2026-12-06T00:57:04.559Z"
 }
