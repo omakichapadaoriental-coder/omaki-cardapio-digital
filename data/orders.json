@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2046",
+      "createdAt": "2026-12-06T22:03:07.517Z",
+      "customerName": "Silvana",
+      "customerPhone": "+5562994013299",
+      "deliveryType": "delivery",
+      "address": "Vereador jovensl Domingues, Quadra 19 lote 12 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 75.9,
+      "total": 77.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#107] Monte seu Poke (300g) • Poke Salmão",
+          "qty": 1,
+          "price": 75.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7437",
       "createdAt": "2026-12-06T20:09:21.595Z",
       "customerName": "Danielle Ribeiro",
@@ -2893,17 +2915,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-2622",
-      "createdAt": "2026-12-06T22:02:53.260Z",
-      "sessionId": "sess_1796594571901",
-      "customerName": "Silvana",
-      "customerPhone": "+5562994013299",
-      "subtotal": 75.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3025,5 +3036,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T22:02:53.260Z"
+  "lastUpdated": "2026-12-06T22:03:07.517Z"
 }
