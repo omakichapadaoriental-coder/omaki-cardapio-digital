@@ -2753,6 +2753,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-7217",
+      "createdAt": "2026-12-06T00:57:01.263Z",
+      "sessionId": "sess_1796518620342",
+      "customerName": "lucas augusto",
+      "customerPhone": "6199196929",
+      "subtotal": 176.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim, 1x Ceviches Tradicionais • Ceviche tropical, 1x Carpaccios Nobres • Carpaccio Salmão Trufado c/ Flor de Sal",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2874,5 +2885,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-05T23:28:56.157Z"
+  "lastUpdated": "2026-12-06T00:57:01.263Z"
 }
