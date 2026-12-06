@@ -2837,6 +2837,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2134",
+      "createdAt": "2026-12-06T20:05:46.569Z",
+      "sessionId": "sess_1796587546063",
+      "customerName": "Danielle  Ribeiro",
+      "customerPhone": "61994356099",
+      "subtotal": 54.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Philadelphia, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2958,5 +2969,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T19:51:35.385Z"
+  "lastUpdated": "2026-12-06T20:05:46.569Z"
 }
