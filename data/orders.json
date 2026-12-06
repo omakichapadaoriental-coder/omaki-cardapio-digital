@@ -2787,6 +2787,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5036",
+      "createdAt": "2026-12-06T00:58:00.473Z",
+      "sessionId": "sess_1796518679919",
+      "customerName": "Otalibas Filho",
+      "customerPhone": "85986050179",
+      "subtotal": 129.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Hot - 30 Peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -2908,5 +2919,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T00:57:04.559Z"
+  "lastUpdated": "2026-12-06T00:58:00.473Z"
 }
