@@ -3055,6 +3055,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5734",
+      "createdAt": "2026-12-07T22:30:24.782Z",
+      "sessionId": "sess_1796682623710",
+      "customerName": "Douglas Eloi Santos",
+      "customerPhone": "62998215822",
+      "subtotal": 161.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo 4 - 35 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3176,5 +3187,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-07T22:18:21.510Z"
+  "lastUpdated": "2026-12-07T22:30:24.782Z"
 }
