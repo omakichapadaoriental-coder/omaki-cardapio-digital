@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-1509",
+      "createdAt": "2026-12-07T22:18:21.510Z",
+      "customerName": "Larissa Selaibe",
+      "customerPhone": "61998898436",
+      "deliveryType": "delivery",
+      "address": "Rua dos lírios 10, 20 — Eldorado",
+      "neighborhood": "Eldorado",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 129.9,
+      "total": 133.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#116] Combo Hot - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7877",
       "createdAt": "2026-12-07T20:56:03.298Z",
       "customerName": "lua",
@@ -3033,17 +3055,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-8378",
-      "createdAt": "2026-12-07T22:18:19.169Z",
-      "sessionId": "sess_1796681898403",
-      "customerName": "Larissa Selaibe",
-      "customerPhone": "61998898436",
-      "subtotal": 129.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Hot - 30 Peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3165,5 +3176,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-07T22:18:19.169Z"
+  "lastUpdated": "2026-12-07T22:18:21.510Z"
 }
