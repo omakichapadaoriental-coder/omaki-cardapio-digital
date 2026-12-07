@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-7877",
+      "createdAt": "2026-12-07T20:56:03.298Z",
+      "customerName": "lua",
+      "customerPhone": "48988601902",
+      "deliveryType": "delivery",
+      "address": "rua 9 q 13 l 7, casa 4 — estancia",
+      "neighborhood": "estancia",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 70.9,
+      "total": 72.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#106] Monte seu Poke (300g) • Poke Salmão, flor de sal, azeite trufado e limão",
+          "qty": 1,
+          "price": 70.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4974",
       "createdAt": "2026-12-07T00:32:43.952Z",
       "customerName": "Cacau",
@@ -3132,5 +3154,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-07T00:32:43.952Z"
+  "lastUpdated": "2026-12-07T20:56:03.298Z"
 }
