@@ -3055,6 +3055,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2924",
+      "createdAt": "2026-12-07T22:56:59.879Z",
+      "sessionId": "sess_1796684218963",
+      "customerName": "Luna",
+      "customerPhone": "6296073034",
+      "subtotal": 186.6,
+      "itemsCount": 4,
+      "itemsSummary": "1x Camarão Imperial Crocante • Camarão crocante, Philadelphia, tarê e cebolinha, 1x Hot Rolls • Hot Roll Camarão, 1x Joys Tradicionais (Sem Arroz) • Joy Alho-poró, 1x Hossomakis • Hossomaki Salmão e Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5734",
       "createdAt": "2026-12-07T22:30:24.782Z",
       "sessionId": "sess_1796682623710",
@@ -3187,5 +3198,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-07T22:30:24.782Z"
+  "lastUpdated": "2026-12-07T22:56:59.879Z"
 }
