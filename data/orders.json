@@ -2989,6 +2989,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6303",
+      "createdAt": "2026-12-07T00:31:47.652Z",
+      "sessionId": "sess_1796603506833",
+      "customerName": "Cacau",
+      "customerPhone": "61986740662",
+      "subtotal": 48.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3110,5 +3121,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-06T23:34:15.557Z"
+  "lastUpdated": "2026-12-07T00:31:47.652Z"
 }
