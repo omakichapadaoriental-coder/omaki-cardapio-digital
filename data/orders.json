@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4974",
+      "createdAt": "2026-12-07T00:32:43.952Z",
+      "customerName": "Cacau",
+      "customerPhone": "61986740662",
+      "deliveryType": "delivery",
+      "address": "Rua dos ipês, Qd 17 lote 15",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Débito",
+      "changeFor": "",
+      "subtotal": 48.9,
+      "total": 48.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#053] Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3172",
       "createdAt": "2026-12-06T23:34:15.557Z",
       "customerName": "EMANNOELA COELHO BEZERRA CAMPELO",
@@ -2989,17 +3011,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-6303",
-      "createdAt": "2026-12-07T00:31:47.652Z",
-      "sessionId": "sess_1796603506833",
-      "customerName": "Cacau",
-      "customerPhone": "61986740662",
-      "subtotal": 48.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-6454",
       "createdAt": "2026-11-29T22:07:32.145Z",
       "sessionId": "sess_1795990051538",
@@ -3121,5 +3132,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-07T00:31:47.652Z"
+  "lastUpdated": "2026-12-07T00:32:43.952Z"
 }
