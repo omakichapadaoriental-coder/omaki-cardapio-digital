@@ -3089,9 +3089,9 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-7432",
-      "createdAt": "2026-12-08T00:24:46.709Z",
-      "sessionId": "sess_1796689485806",
+      "id": "ABN-7345",
+      "createdAt": "2026-12-08T00:35:24.028Z",
+      "sessionId": "sess_1796690122948",
       "customerName": "Yuval Shani",
       "customerPhone": "21997678826",
       "subtotal": 57.9,
@@ -3243,5 +3243,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-08T00:26:18.782Z"
+  "lastUpdated": "2026-12-08T00:35:24.028Z"
 }
