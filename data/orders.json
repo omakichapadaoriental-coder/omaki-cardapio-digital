@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-6871",
+      "createdAt": "2026-12-08T00:37:23.144Z",
+      "customerName": "Yuval Shani",
+      "customerPhone": "21997678826",
+      "deliveryType": "delivery",
+      "address": "Rua Quaresmeira Quadra 7 Lote 4, Casa 2 — Eldorado",
+      "neighborhood": "Eldorado",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 57.9,
+      "total": 59.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#142] Yakisoba Tradicional (400g) • Carne",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6960",
       "createdAt": "2026-12-08T00:26:18.782Z",
       "customerName": "Beatriz Silva Urel",
@@ -3089,17 +3111,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-7345",
-      "createdAt": "2026-12-08T00:35:24.028Z",
-      "sessionId": "sess_1796690122948",
-      "customerName": "Yuval Shani",
-      "customerPhone": "21997678826",
-      "subtotal": 57.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Yakisoba Tradicional (400g) • Carne",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3243,5 +3254,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-08T00:35:24.028Z"
+  "lastUpdated": "2026-12-08T00:37:23.144Z"
 }
