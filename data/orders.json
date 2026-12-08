@@ -3055,6 +3055,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-4960",
+      "createdAt": "2026-12-08T00:26:17.466Z",
+      "sessionId": "sess_1796689576634",
+      "customerName": "Beatriz Silva Urel",
+      "customerPhone": "14981709491",
+      "subtotal": 279.7,
+      "itemsCount": 4,
+      "itemsSummary": "1x Combo Chapada - 40 peças, 2x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-7432",
       "createdAt": "2026-12-08T00:24:46.709Z",
       "sessionId": "sess_1796689485806",
@@ -3209,5 +3220,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-08T00:24:46.709Z"
+  "lastUpdated": "2026-12-08T00:26:17.466Z"
 }
