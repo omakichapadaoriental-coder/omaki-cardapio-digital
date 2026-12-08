@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-6960",
+      "createdAt": "2026-12-08T00:26:18.782Z",
+      "customerName": "Beatriz Silva Urel",
+      "customerPhone": "14981709491",
+      "deliveryType": "delivery",
+      "address": "Rua Quaresmeira,  POUSADA CASA DE SHIVA, Qd 06 lote 05 Setor — Res. Eldorado",
+      "neighborhood": "Res. Eldorado",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 279.7,
+      "total": 283.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        },
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 2,
+          "price": 51.9,
+          "option": null
+        },
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1509",
       "createdAt": "2026-12-07T22:18:21.510Z",
       "customerName": "Larissa Selaibe",
@@ -3055,17 +3089,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-4960",
-      "createdAt": "2026-12-08T00:26:17.466Z",
-      "sessionId": "sess_1796689576634",
-      "customerName": "Beatriz Silva Urel",
-      "customerPhone": "14981709491",
-      "subtotal": 279.7,
-      "itemsCount": 4,
-      "itemsSummary": "1x Combo Chapada - 40 peças, 2x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7432",
       "createdAt": "2026-12-08T00:24:46.709Z",
       "sessionId": "sess_1796689485806",
@@ -3220,5 +3243,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-08T00:26:17.466Z"
+  "lastUpdated": "2026-12-08T00:26:18.782Z"
 }
