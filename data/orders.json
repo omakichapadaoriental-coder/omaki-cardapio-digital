@@ -3111,6 +3111,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1337",
+      "createdAt": "2026-12-10T21:04:23.800Z",
+      "sessionId": "sess_1796936662954",
+      "customerName": "Jadh Ferreira Novais",
+      "customerPhone": "64981627469",
+      "subtotal": 125.80000000000001,
+      "itemsCount": 2,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão, 1x Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3254,5 +3265,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-08T00:37:23.144Z"
+  "lastUpdated": "2026-12-10T21:04:23.800Z"
 }
