@@ -3211,6 +3211,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9258",
+      "createdAt": "2026-12-11T23:11:39.373Z",
+      "sessionId": "sess_1797030698610",
+      "customerName": "Suzanne Aguiar",
+      "customerPhone": "61996740371",
+      "subtotal": 102.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá, 1x Uramaki elegância do oriente, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3354,5 +3365,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-11T20:54:12.416Z"
+  "lastUpdated": "2026-12-11T23:11:39.373Z"
 }
