@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-3180",
+      "createdAt": "2026-12-11T20:48:17.284Z",
+      "customerName": "Márcia silva",
+      "customerPhone": "62993043235",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 48.9,
+      "total": 48.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#053] Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8746",
       "createdAt": "2026-12-11T20:12:37.951Z",
       "customerName": "Isabela de Souza Brito",
@@ -3167,17 +3189,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5871",
-      "createdAt": "2026-12-11T20:48:04.976Z",
-      "sessionId": "sess_1797022082865",
-      "customerName": "Márcia silva",
-      "customerPhone": "62993043235",
-      "subtotal": 48.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3321,5 +3332,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-11T20:48:04.976Z"
+  "lastUpdated": "2026-12-11T20:48:17.285Z"
 }
