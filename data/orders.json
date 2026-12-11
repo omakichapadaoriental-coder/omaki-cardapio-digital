@@ -3189,6 +3189,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5298",
+      "createdAt": "2026-12-11T20:54:06.644Z",
+      "sessionId": "sess_1797022444947",
+      "customerName": "Marcia Silva",
+      "customerPhone": "62993043235",
+      "subtotal": 39.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Gunkans • Gunkan Couve crispy",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3332,5 +3343,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-11T20:48:17.285Z"
+  "lastUpdated": "2026-12-11T20:54:06.644Z"
 }
