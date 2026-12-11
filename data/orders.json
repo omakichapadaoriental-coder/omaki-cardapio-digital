@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2237",
+      "createdAt": "2026-12-11T20:54:12.416Z",
+      "customerName": "Marcia Silva",
+      "customerPhone": "62993043235",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Débito",
+      "changeFor": "",
+      "subtotal": 39.9,
+      "total": 41.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#027] Gunkans • Gunkan Couve crispy",
+          "qty": 1,
+          "price": 39.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3180",
       "createdAt": "2026-12-11T20:48:17.284Z",
       "customerName": "Márcia silva",
@@ -3189,17 +3211,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5298",
-      "createdAt": "2026-12-11T20:54:06.644Z",
-      "sessionId": "sess_1797022444947",
-      "customerName": "Marcia Silva",
-      "customerPhone": "62993043235",
-      "subtotal": 39.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Gunkans • Gunkan Couve crispy",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-2924",
       "createdAt": "2026-12-07T22:56:59.879Z",
       "sessionId": "sess_1796684218963",
@@ -3343,5 +3354,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-11T20:54:06.644Z"
+  "lastUpdated": "2026-12-11T20:54:12.416Z"
 }
