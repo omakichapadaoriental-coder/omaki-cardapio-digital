@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-7054",
+      "createdAt": "2026-12-12T00:25:10.567Z",
+      "customerName": "Junior",
+      "customerPhone": "61996697762",
+      "deliveryType": "delivery",
+      "address": "Rua pali palan, atras de vcs! Perto do restaurante da dona antonia,, 02 — Centro",
+      "neighborhood": "Centro",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 82.8,
+      "total": 84.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#066] Hot Rolls • Hot Roll Alho-poró",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#001] Harumakis Crocantes • Camarão, Philadelphia e alho-poró",
+          "qty": 1,
+          "price": 33.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2348",
       "createdAt": "2026-12-12T00:24:28.810Z",
       "customerName": "Junior",
@@ -3239,17 +3267,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-8188",
-      "createdAt": "2026-12-12T00:24:58.796Z",
-      "sessionId": "sess_1797035098243",
-      "customerName": "Junior",
-      "customerPhone": "61996697762",
-      "subtotal": 82.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Harumakis Crocantes • Camarão, Philadelphia e alho-poró",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3404,5 +3421,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-12T00:24:58.796Z"
+  "lastUpdated": "2026-12-12T00:25:10.567Z"
 }
