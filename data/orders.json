@@ -3239,6 +3239,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8188",
+      "createdAt": "2026-12-12T00:24:58.796Z",
+      "sessionId": "sess_1797035098243",
+      "customerName": "Junior",
+      "customerPhone": "61996697762",
+      "subtotal": 82.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Harumakis Crocantes • Camarão, Philadelphia e alho-poró",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3393,5 +3404,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-12T00:24:28.810Z"
+  "lastUpdated": "2026-12-12T00:24:58.796Z"
 }
