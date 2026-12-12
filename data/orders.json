@@ -1,6 +1,64 @@
 {
   "orders": [
     {
+      "id": "OMK-9055",
+      "createdAt": "2026-12-12T21:22:32.154Z",
+      "customerName": "Fernanda Lima de Andrade",
+      "customerPhone": "61996456547",
+      "deliveryType": "delivery",
+      "address": "Casa aurora - Rua violeta, Casa 6 — Alto Paraíso de Goiás",
+      "neighborhood": "Alto Paraíso de Goiás",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 1016.2999999999998,
+      "total": 1020.2999999999998,
+      "notes": "Envias molhos e palito para 14 pessoas",
+      "items": [
+        {
+          "name": "[#060] Combo 8 - 60 peças",
+          "qty": 1,
+          "price": 320.9,
+          "option": null
+        },
+        {
+          "name": "[#112] Combo Camarão - 30 Peças",
+          "qty": 1,
+          "price": 144.9,
+          "option": null
+        },
+        {
+          "name": "[#116] Combo Hot - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        },
+        {
+          "name": "[#116] Combo Hot - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        },
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        },
+        {
+          "name": "[#012] Ceviches Tradicionais • Ceviche tropical",
+          "qty": 2,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#016] Camarão Imperial Crocante • Camarão crocante, Philadelphia, tarê e cebolinha",
+          "qty": 1,
+          "price": 54.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7054",
       "createdAt": "2026-12-12T00:25:10.567Z",
       "customerName": "Junior",
@@ -3267,17 +3325,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5458",
-      "createdAt": "2026-12-12T21:22:05.332Z",
-      "sessionId": "sess_1797110524557",
-      "customerName": "Fernanda Lima de Andrade",
-      "customerPhone": "61996456547",
-      "subtotal": 1016.2999999999998,
-      "itemsCount": 8,
-      "itemsSummary": "1x Combo 8 - 60 peças, 1x Combo Camarão - 30 Peças, 1x Combo Hot - 30 Peças, 1x Combo Hot - 30 Peças, 1x Combo Chapada - 40 peças, 2x Ceviches Tradicionais • Ceviche tropical, 1x Camarão Imperial Crocante • Camarão crocante, Philadelphia, tarê e cebolinha",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3432,5 +3479,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-12T21:22:05.332Z"
+  "lastUpdated": "2026-12-12T21:22:32.154Z"
 }
