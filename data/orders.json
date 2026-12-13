@@ -3369,6 +3369,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3875",
+      "createdAt": "2026-12-13T22:26:38.339Z",
+      "sessionId": "sess_1797200797495",
+      "customerName": "BRUNA MARA CAMPOS DO NASCIMENTO",
+      "customerPhone": "61996221260",
+      "subtotal": 92.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Salmão e alho-poró, 1x Uramakis Tradicionais • Uramaki Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3523,5 +3534,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-13T21:41:52.419Z"
+  "lastUpdated": "2026-12-13T22:26:38.339Z"
 }
