@@ -3397,6 +3397,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9499",
+      "createdAt": "2026-12-13T23:16:48.012Z",
+      "sessionId": "sess_1797203807092",
+      "customerName": "Roberta Souza",
+      "customerPhone": "62981230724",
+      "subtotal": 119,
+      "itemsCount": 3,
+      "itemsSummary": "2x Refrigerantes, Águas & Energético • Guaraná 350ml, 1x Combo do Guia - 30 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3551,5 +3562,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-13T22:27:38.200Z"
+  "lastUpdated": "2026-12-13T23:16:48.012Z"
 }
