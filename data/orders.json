@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-9511",
+      "createdAt": "2026-12-13T21:20:37.846Z",
+      "customerName": "RAIANE Lobo de Souza",
+      "customerPhone": "62999408914",
+      "deliveryType": "delivery",
+      "address": "Avenida esperanto, Sn — Novo Horizonte",
+      "neighborhood": "Novo Horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 57.9,
+      "total": 59.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9055",
       "createdAt": "2026-12-12T21:22:32.154Z",
       "customerName": "Fernanda Lima de Andrade",
@@ -3325,17 +3347,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5835",
-      "createdAt": "2026-12-13T21:19:42.095Z",
-      "sessionId": "sess_1797196838986",
-      "customerName": "RAIANE Lobo de Souza",
-      "customerPhone": "62999408914",
-      "subtotal": 57.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3490,5 +3501,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-13T21:19:42.095Z"
+  "lastUpdated": "2026-12-13T21:20:37.846Z"
 }
