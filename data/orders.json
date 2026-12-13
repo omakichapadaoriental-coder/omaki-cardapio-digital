@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-7546",
+      "createdAt": "2026-12-13T23:40:59.969Z",
+      "customerName": "Júlia Gonçalves Lima",
+      "customerPhone": "32984035788",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Débito",
+      "changeFor": "",
+      "subtotal": 171.6,
+      "total": 173.6,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#089] Uramakis Tradicionais • Uramaki Camarão imperial",
+          "qty": 1,
+          "price": 49.9,
+          "option": null
+        },
+        {
+          "name": "[#076] Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        },
+        {
+          "name": "[#027] Gunkans • Gunkan Couve crispy",
+          "qty": 1,
+          "price": 39.9,
+          "option": null
+        },
+        {
+          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
+          "qty": 1,
+          "price": 45.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1179",
       "createdAt": "2026-12-13T23:17:28.769Z",
       "customerName": "Roberta Souza",
@@ -3425,17 +3465,6 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-2949",
-      "createdAt": "2026-12-13T23:39:21.397Z",
-      "sessionId": "sess_1797205159913",
-      "customerName": "Júlia Gonçalves Lima",
-      "customerPhone": "32984035788",
-      "subtotal": 171.6,
-      "itemsCount": 4,
-      "itemsSummary": "1x Uramakis Tradicionais • Uramaki Camarão imperial, 1x Joys Tradicionais (Sem Arroz) • Joy Geléia de maracujá, 1x Gunkans • Gunkan Couve crispy, 1x Uramakis Tradicionais • Uramaki Salmão",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3590,5 +3619,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-13T23:39:21.398Z"
+  "lastUpdated": "2026-12-13T23:40:59.969Z"
 }
