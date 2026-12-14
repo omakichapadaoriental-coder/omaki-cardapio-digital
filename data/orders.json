@@ -3465,9 +3465,9 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-1173",
-      "createdAt": "2026-12-14T01:01:32.973Z",
-      "sessionId": "sess_1797210092718",
+      "id": "ABN-1574",
+      "createdAt": "2026-12-14T01:01:43.388Z",
+      "sessionId": "sess_1797210103158",
       "customerName": "Augusto",
       "customerPhone": "+557867210334",
       "subtotal": 166.6,
@@ -3652,5 +3652,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:01:32.973Z"
+  "lastUpdated": "2026-12-14T01:01:43.388Z"
 }
