@@ -3435,9 +3435,9 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-4220",
-      "createdAt": "2026-12-14T01:11:27.882Z",
-      "sessionId": "sess_1797210687067",
+      "id": "ABN-5235",
+      "createdAt": "2026-12-14T01:18:01.988Z",
+      "sessionId": "sess_1797211081549",
       "customerName": "Renata Fernandes Muniz",
       "customerPhone": "61984823433",
       "subtotal": 118,
@@ -3622,5 +3622,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:15:17.398Z"
+  "lastUpdated": "2026-12-14T01:18:01.988Z"
 }
