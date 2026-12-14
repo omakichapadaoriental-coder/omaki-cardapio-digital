@@ -3465,6 +3465,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2824",
+      "createdAt": "2026-12-14T00:46:32.868Z",
+      "sessionId": "sess_1797209192065",
+      "customerName": "Maria Eduarda",
+      "customerPhone": "62991590692",
+      "subtotal": 67.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3619,5 +3630,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-13T23:40:59.969Z"
+  "lastUpdated": "2026-12-14T00:46:32.868Z"
 }
