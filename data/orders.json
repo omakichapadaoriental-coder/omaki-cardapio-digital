@@ -3476,9 +3476,9 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-1358",
-      "createdAt": "2026-12-14T01:01:24.446Z",
-      "sessionId": "sess_1797210083637",
+      "id": "ABN-7469",
+      "createdAt": "2026-12-14T01:02:00.326Z",
+      "sessionId": "sess_1797210119685",
       "customerName": "Augusto",
       "customerPhone": "7867210334",
       "subtotal": 166.6,
@@ -3652,5 +3652,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:01:43.388Z"
+  "lastUpdated": "2026-12-14T01:02:00.326Z"
 }
