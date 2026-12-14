@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4230",
+      "createdAt": "2026-12-14T01:15:17.398Z",
+      "customerName": "Luan Ribeiro",
+      "customerPhone": "62981908129",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 132,
+      "total": 136,
+      "notes": "Coloca bastante tare por favor, não precisa de shoyu.",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9348",
       "createdAt": "2026-12-14T01:03:04.141Z",
       "customerName": "Augusto",
@@ -3409,84 +3431,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-3555",
-      "createdAt": "2026-11-04T00:08:48.186Z",
-      "customerName": "Hélio vinicios Alves Siqueira",
-      "customerPhone": "62996426575",
-      "deliveryType": "delivery",
-      "address": "Rua luiz Gonzaga, Quadra 41 lote 12 — Monte Sinai",
-      "neighborhood": "Monte Sinai",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 314.29999999999995,
-      "total": 316.29999999999995,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#054] Temakis Tradicionais & Especiais • Salmão e Cebolinha",
-          "qty": 1,
-          "price": 47.9,
-          "option": null
-        },
-        {
-          "name": "[#071] Sashimis Tradicionais • Sashimi de Salmão",
-          "qty": 1,
-          "price": 38.9,
-          "option": null
-        },
-        {
-          "name": "[#074] Joys Tradicionais (Sem Arroz) • Joy Cebolinha",
-          "qty": 1,
-          "price": 36.9,
-          "option": null
-        },
-        {
-          "name": "[#161] Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
-          "qty": 2,
-          "price": 8,
-          "option": null
-        },
-        {
-          "name": "[#102] Niguiris • Niguiri de Salmão",
-          "qty": 1,
-          "price": 35.9,
-          "option": null
-        },
-        {
-          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
-          "qty": 1,
-          "price": 46.9,
-          "option": null
-        },
-        {
-          "name": "[#086] Hossomakis • Hossomaki Salmão e Philadelphia",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        },
-        {
-          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-7469",
-      "createdAt": "2026-12-14T01:14:32.888Z",
-      "sessionId": "sess_1797210871946",
-      "customerName": "Luan Ribeiro",
-      "customerPhone": "62981908129",
-      "subtotal": 132,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Omaki - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4220",
       "createdAt": "2026-12-14T01:11:27.882Z",
@@ -3675,5 +3622,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:14:32.888Z"
+  "lastUpdated": "2026-12-14T01:15:17.398Z"
 }
