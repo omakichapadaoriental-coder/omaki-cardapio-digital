@@ -3465,6 +3465,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1173",
+      "createdAt": "2026-12-14T01:01:32.973Z",
+      "sessionId": "sess_1797210092718",
+      "customerName": "Augusto",
+      "customerPhone": "+557867210334",
+      "subtotal": 166.6,
+      "itemsCount": 4,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Hossomakis • Hossomaki Salmão e Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-1358",
       "createdAt": "2026-12-14T01:01:24.446Z",
       "sessionId": "sess_1797210083637",
@@ -3641,5 +3652,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:01:24.446Z"
+  "lastUpdated": "2026-12-14T01:01:32.973Z"
 }
