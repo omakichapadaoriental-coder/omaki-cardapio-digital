@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-9348",
+      "createdAt": "2026-12-14T01:03:04.141Z",
+      "customerName": "Augusto",
+      "customerPhone": "7867210334",
+      "deliveryType": "delivery",
+      "address": "Rua 13 quadra 16 lote 06, Casa 06 — Cidade alta",
+      "neighborhood": "Cidade alta",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 166.6,
+      "total": 168.6,
+      "notes": "Manda mensagem e buzina quando chegar",
+      "items": [
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#100] Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        },
+        {
+          "name": "[#100] Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        },
+        {
+          "name": "[#086] Hossomakis • Hossomaki Salmão e Philadelphia",
+          "qty": 1,
+          "price": 45.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7546",
       "createdAt": "2026-12-13T23:40:59.969Z",
       "customerName": "Júlia Gonçalves Lima",
@@ -3433,34 +3473,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8552",
-      "createdAt": "2026-11-03T23:50:08.643Z",
-      "customerName": "Emanuely",
-      "customerPhone": "62998314262",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 94.8,
-      "total": 96.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        },
-        {
-          "name": "[#067] Hot Rolls • Hot Roll Camarão",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3470,17 +3482,6 @@
       "sessionId": "sess_1797210103158",
       "customerName": "Augusto",
       "customerPhone": "+557867210334",
-      "subtotal": 166.6,
-      "itemsCount": 4,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Hossomakis • Hossomaki Salmão e Philadelphia",
-      "stepReached": "checkout"
-    },
-    {
-      "id": "ABN-7469",
-      "createdAt": "2026-12-14T01:02:00.326Z",
-      "sessionId": "sess_1797210119685",
-      "customerName": "Augusto",
-      "customerPhone": "7867210334",
       "subtotal": 166.6,
       "itemsCount": 4,
       "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Hossomakis • Hossomaki Salmão e Philadelphia",
@@ -3652,5 +3653,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:02:00.326Z"
+  "lastUpdated": "2026-12-14T01:03:04.141Z"
 }
