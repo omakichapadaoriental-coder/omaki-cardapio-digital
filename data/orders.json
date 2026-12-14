@@ -3441,6 +3441,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-7519",
+      "createdAt": "2026-12-14T23:55:31.475Z",
+      "sessionId": "sess_1797292530640",
+      "customerName": "Rafael Escalante",
+      "customerPhone": "61993811855",
+      "subtotal": 225,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Chapada - 40 peças, 1x Combo do Guia - 30 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5235",
       "createdAt": "2026-12-14T01:18:01.988Z",
       "sessionId": "sess_1797211081549",
@@ -3628,5 +3639,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:24:31.937Z"
+  "lastUpdated": "2026-12-14T23:55:31.475Z"
 }
