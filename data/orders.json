@@ -3435,6 +3435,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9663",
+      "createdAt": "2026-12-14T01:23:58.033Z",
+      "sessionId": "sess_1797211437658",
+      "customerName": "Walisom  Ferraz",
+      "customerPhone": "62999488102",
+      "subtotal": 165.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão, 2x Temakis Tradicionais & Especiais • Hot Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5235",
       "createdAt": "2026-12-14T01:18:01.988Z",
       "sessionId": "sess_1797211081549",
@@ -3622,5 +3633,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T01:18:01.988Z"
+  "lastUpdated": "2026-12-14T01:23:58.033Z"
 }
