@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-3448",
+      "createdAt": "2026-12-15T00:14:53.711Z",
+      "customerName": "JOANA BONADIMAN",
+      "customerPhone": "62999271501",
+      "deliveryType": "delivery",
+      "address": "Rua dos Serafins q 22 lt 16, 16 — Eldorado 3",
+      "neighborhood": "Eldorado 3",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 187.8,
+      "total": 190.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#111] Camarão Imperial - 25 Peças",
+          "qty": 1,
+          "price": 138.9,
+          "option": null
+        },
+        {
+          "name": "[#065] Hot Rolls • Hot Roll Couve crispy",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6570",
       "createdAt": "2026-12-14T23:56:56.046Z",
       "customerName": "Rafael Escalante",
@@ -3409,34 +3437,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-3224",
-      "createdAt": "2026-11-07T22:20:58.509Z",
-      "customerName": "Mariana",
-      "customerPhone": "62999360659",
-      "deliveryType": "delivery",
-      "address": "Rua B Quadra 01 Lote 15, 15 — Vila Bandeira",
-      "neighborhood": "Vila Bandeira",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 178.8,
-      "total": 182.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#001] Harumakis Crocantes • Camarão, Philadelphia e alho-poró",
-          "qty": 1,
-          "price": 33.9,
-          "option": null
-        },
-        {
-          "name": "[#112] Combo Camarão - 30 Peças",
-          "qty": 1,
-          "price": 144.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3615,18 +3615,7 @@
       "itemsCount": 2,
       "itemsSummary": "2x Combo Hossomaki - 28 Peças",
       "stepReached": "checkout"
-    },
-    {
-      "id": "ABN-8086",
-      "createdAt": "2026-12-15T00:13:28.918Z",
-      "sessionId": "sess_1797293608061",
-      "customerName": "JOANA BONADIMAN",
-      "customerPhone": "62999271501",
-      "subtotal": 187.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Camarão Imperial - 25 Peças, 1x Hot Rolls • Hot Roll Couve crispy",
-      "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-15T00:13:28.918Z"
+  "lastUpdated": "2026-12-15T00:14:53.711Z"
 }
