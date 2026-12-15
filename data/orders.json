@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-6494",
+      "createdAt": "2026-12-15T22:26:49.952Z",
+      "customerName": "Wan Basther",
+      "customerPhone": "62981506351",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 51.9,
+      "total": 51.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 1,
+          "price": 51.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3448",
       "createdAt": "2026-12-15T00:14:53.711Z",
       "customerName": "JOANA BONADIMAN",
@@ -3409,48 +3431,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2926",
-      "createdAt": "2026-11-08T00:14:54.464Z",
-      "customerName": "Maiara",
-      "customerPhone": "62999564317",
-      "deliveryType": "delivery",
-      "address": "Rua avenida dos jatobares, Q.3 L14 — Cidade Alta",
-      "neighborhood": "Cidade Alta",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 105.8,
-      "total": 107.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#064] Hot Rolls • Hot Philadelphia sem arroz",
-          "qty": 1,
-          "price": 56.9,
-          "option": null
-        },
-        {
-          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-6889",
-      "createdAt": "2026-12-15T22:26:46.763Z",
-      "sessionId": "sess_1797373605608",
-      "customerName": "Wan Basther",
-      "customerPhone": "62981506351",
-      "subtotal": 51.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5235",
       "createdAt": "2026-12-14T01:18:01.988Z",
@@ -3628,5 +3611,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-15T22:26:46.763Z"
+  "lastUpdated": "2026-12-15T22:26:49.952Z"
 }
