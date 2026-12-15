@@ -3617,16 +3617,16 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-2696",
-      "createdAt": "2026-11-06T23:38:55.029Z",
-      "sessionId": "sess_1794008332724",
+      "id": "ABN-8086",
+      "createdAt": "2026-12-15T00:13:28.918Z",
+      "sessionId": "sess_1797293608061",
       "customerName": "JOANA BONADIMAN",
       "customerPhone": "62999271501",
       "subtotal": 187.8,
       "itemsCount": 2,
-      "itemsSummary": "1x Hot Rolls • Hot Roll Couve crispy, 1x Camarão Imperial - 25 Peças",
+      "itemsSummary": "1x Camarão Imperial - 25 Peças, 1x Hot Rolls • Hot Roll Couve crispy",
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-14T23:56:56.047Z"
+  "lastUpdated": "2026-12-15T00:13:28.918Z"
 }
