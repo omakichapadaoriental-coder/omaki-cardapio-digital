@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-3599",
+      "createdAt": "2026-12-15T23:49:48.763Z",
+      "customerName": "Isac Garcêz de Mendonça",
+      "customerPhone": "62998385949",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 132,
+      "total": 136,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9753",
       "createdAt": "2026-12-15T23:41:17.332Z",
       "customerName": "Yuval Shani",
@@ -3415,42 +3437,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-5656",
-      "createdAt": "2026-11-08T01:34:39.728Z",
-      "customerName": "Fernanda De carvalho soares",
-      "customerPhone": "62996997507",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Dinheiro",
-      "changeFor": "",
-      "subtotal": 64.9,
-      "total": 66.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#109] Monte seu Poke (300g) • Poke Camarão Imperial (4un)",
-          "qty": 1,
-          "price": 64.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-8890",
-      "createdAt": "2026-12-15T23:48:56.821Z",
-      "sessionId": "sess_1797378536033",
-      "customerName": "Isac Garcêz de Mendonça",
-      "customerPhone": "62998385949",
-      "subtotal": 132,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Omaki - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4785",
       "createdAt": "2026-12-15T22:27:05.302Z",
@@ -3639,5 +3628,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-15T23:48:56.821Z"
+  "lastUpdated": "2026-12-15T23:49:48.763Z"
 }
