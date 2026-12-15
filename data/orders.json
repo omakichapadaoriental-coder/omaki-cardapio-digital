@@ -3441,6 +3441,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8890",
+      "createdAt": "2026-12-15T23:48:56.821Z",
+      "sessionId": "sess_1797378536033",
+      "customerName": "Isac Garcêz de Mendonça",
+      "customerPhone": "62998385949",
+      "subtotal": 132,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Omaki - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4785",
       "createdAt": "2026-12-15T22:27:05.302Z",
       "sessionId": "sess_1797373624780",
@@ -3628,5 +3639,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-15T23:41:17.332Z"
+  "lastUpdated": "2026-12-15T23:48:56.821Z"
 }
