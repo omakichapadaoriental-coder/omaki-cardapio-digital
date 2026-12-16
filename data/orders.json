@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-8246",
+      "createdAt": "2026-12-16T00:07:55.626Z",
+      "customerName": "Kamila da silva pereira",
+      "customerPhone": "+447723194166",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3599",
       "createdAt": "2026-12-15T23:49:48.763Z",
       "customerName": "Isac Garcêz de Mendonça",
@@ -3415,42 +3437,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8966",
-      "createdAt": "2026-11-08T21:58:26.918Z",
-      "customerName": "ALANA LUCIA CARDOSO DE MOURA PAULINO",
-      "customerPhone": "62996411344",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 138.9,
-      "total": 141.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#114] Combo Misto - 28 Peças",
-          "qty": 1,
-          "price": 138.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-9151",
-      "createdAt": "2026-12-16T00:07:52.521Z",
-      "sessionId": "sess_1797379671962",
-      "customerName": "Kamila da silva pereira",
-      "customerPhone": "+447723194166",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
@@ -3650,5 +3639,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-16T00:07:52.521Z"
+  "lastUpdated": "2026-12-16T00:07:55.626Z"
 }
