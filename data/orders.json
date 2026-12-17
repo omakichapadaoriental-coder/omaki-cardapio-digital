@@ -1,6 +1,52 @@
 {
   "orders": [
     {
+      "id": "OMK-4652",
+      "createdAt": "2026-12-17T22:18:36.458Z",
+      "customerName": "Ana Jessyca Fonseca",
+      "customerPhone": "62998298537",
+      "deliveryType": "delivery",
+      "address": "Rua Ilário Moura Qd 7 lote 10, 10 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 256.5,
+      "total": 258.5,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#063] Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#040] Sashimis Especiais • Sashimi Tesouro do Chef",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#100] Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        },
+        {
+          "name": "[#081] Joy Ebi Fry • Joy Ebi Fry Geleia de maracujá, cebolinha, azeite e flor de sal",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8246",
       "createdAt": "2026-12-16T00:07:55.626Z",
       "customerName": "Kamila da silva pereira",
@@ -3409,48 +3455,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6016",
-      "createdAt": "2026-11-08T22:06:13.969Z",
-      "customerName": "Roberta Alice Santos",
-      "customerPhone": "99985499346",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 95.8,
-      "total": 97.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#089] Uramakis Tradicionais • Uramaki Camarão imperial",
-          "qty": 1,
-          "price": 49.9,
-          "option": null
-        },
-        {
-          "name": "[#086] Hossomakis • Hossomaki Salmão e Philadelphia",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-7908",
-      "createdAt": "2026-12-17T22:18:01.697Z",
-      "sessionId": "sess_1797545880898",
-      "customerName": "Ana Jessyca Fonseca",
-      "customerPhone": "62998298537",
-      "subtotal": 256.5,
-      "itemsCount": 5,
-      "itemsSummary": "1x Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró, 1x Sashimis Especiais • Sashimi Tesouro do Chef, 1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Joy Ebi Fry • Joy Ebi Fry Geleia de maracujá, cebolinha, azeite e flor de sal",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
@@ -3650,5 +3657,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-17T22:18:01.697Z"
+  "lastUpdated": "2026-12-17T22:18:36.458Z"
 }
