@@ -3441,6 +3441,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-7908",
+      "createdAt": "2026-12-17T22:18:01.697Z",
+      "sessionId": "sess_1797545880898",
+      "customerName": "Ana Jessyca Fonseca",
+      "customerPhone": "62998298537",
+      "subtotal": 256.5,
+      "itemsCount": 5,
+      "itemsSummary": "1x Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró, 1x Sashimis Especiais • Sashimi Tesouro do Chef, 1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Niguiris • Niguiri Salmão maçaricado, Philadelphia, tarê, alho-poró, 1x Joy Ebi Fry • Joy Ebi Fry Geleia de maracujá, cebolinha, azeite e flor de sal",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
       "sessionId": "sess_1797378829054",
@@ -3639,5 +3650,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-16T00:07:55.626Z"
+  "lastUpdated": "2026-12-17T22:18:01.697Z"
 }
