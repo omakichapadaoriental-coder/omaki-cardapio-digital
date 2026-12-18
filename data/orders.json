@@ -3453,6 +3453,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1001",
+      "createdAt": "2026-12-18T23:00:29.841Z",
+      "sessionId": "sess_1797634829046",
+      "customerName": "Mei",
+      "customerPhone": "62982566780",
+      "subtotal": 107,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo do Guia - 30 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
       "sessionId": "sess_1797378829054",
@@ -3651,5 +3662,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-17T23:14:14.571Z"
+  "lastUpdated": "2026-12-18T23:00:29.841Z"
 }
