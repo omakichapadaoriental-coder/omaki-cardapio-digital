@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-8824",
+      "createdAt": "2026-12-19T21:44:48.757Z",
+      "customerName": "Douglas",
+      "customerPhone": "62998215822",
+      "deliveryType": "delivery",
+      "address": "Rua 4, 4 — A baixo o Vila Toa",
+      "neighborhood": "A baixo o Vila Toa",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 205.8,
+      "total": 209.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#005] Guioza",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        },
+        {
+          "name": "[#058] Combo 4 - 35 peças",
+          "qty": 1,
+          "price": 161.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5507",
       "createdAt": "2026-12-18T23:00:33.643Z",
       "customerName": "Mei",
@@ -3415,34 +3443,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9301",
-      "createdAt": "2026-11-08T22:54:17.315Z",
-      "customerName": "JOSE OTALIBAS ROCHA FILH",
-      "customerPhone": "85986050179",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 116.8,
-      "total": 118.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
-          "qty": 1,
-          "price": 57.9,
-          "option": null
-        },
-        {
-          "name": "[#041] Uramaki elegância do oriente",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3521,17 +3521,6 @@
       "subtotal": 186.6,
       "itemsCount": 4,
       "itemsSummary": "1x Camarão Imperial Crocante • Camarão crocante, Philadelphia, tarê e cebolinha, 1x Hot Rolls • Hot Roll Camarão, 1x Joys Tradicionais (Sem Arroz) • Joy Alho-poró, 1x Hossomakis • Hossomaki Salmão e Philadelphia",
-      "stepReached": "checkout"
-    },
-    {
-      "id": "ABN-9255",
-      "createdAt": "2026-12-19T21:40:50.261Z",
-      "sessionId": "sess_1797716449434",
-      "customerName": "Douglas",
-      "customerPhone": "62998215822",
-      "subtotal": 205.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Guioza, 1x Combo 4 - 35 peças",
       "stepReached": "checkout"
     },
     {
@@ -3645,5 +3634,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T21:40:50.261Z"
+  "lastUpdated": "2026-12-19T21:44:48.757Z"
 }
