@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-1899",
+      "createdAt": "2026-12-19T22:57:20.616Z",
+      "customerName": "JOSE OTALIBAS ROCHA FILH",
+      "customerPhone": "85986050179",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2171",
       "createdAt": "2026-12-19T21:59:53.079Z",
       "customerName": "Jaqueline",
@@ -3427,42 +3449,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6345",
-      "createdAt": "2026-11-08T23:13:55.152Z",
-      "customerName": "Cecilyanme Seravali",
-      "customerPhone": "11943365917",
-      "deliveryType": "delivery",
-      "address": "Rua Luiz Gonzaga, 44",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 51.9,
-      "total": 51.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
-          "qty": 1,
-          "price": 51.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-6583",
-      "createdAt": "2026-12-19T22:57:16.884Z",
-      "sessionId": "sess_1797721036130",
-      "customerName": "JOSE OTALIBAS ROCHA FILH",
-      "customerPhone": "85986050179",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
@@ -3651,5 +3640,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T22:57:16.884Z"
+  "lastUpdated": "2026-12-19T22:57:20.617Z"
 }
