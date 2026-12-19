@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-2171",
+      "createdAt": "2026-12-19T21:59:53.079Z",
+      "customerName": "Jaqueline",
+      "customerPhone": "62993571875",
+      "deliveryType": "delivery",
+      "address": "Rua Di Laura / Vila Caju, Qd 1 Lote 9 s/n  Casa 03 — Eldourado",
+      "neighborhood": "Eldourado",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 182.9,
+      "total": 186.9,
+      "notes": "Queria que trocasse o uramaki skin por alguma outra coisa. Por hossomaki.",
+      "items": [
+        {
+          "name": "[#107] Monte seu Poke (300g) • Poke Salmão",
+          "qty": 1,
+          "price": 67.9,
+          "option": null
+        },
+        {
+          "name": "[#180] Combo do Guia - 30 peças",
+          "qty": 1,
+          "price": 107,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4330",
       "createdAt": "2026-12-19T21:58:17.617Z",
       "customerName": "Jaqueline",
@@ -3415,34 +3449,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6821",
-      "createdAt": "2026-11-08T22:58:56.726Z",
-      "customerName": "Renata",
-      "customerPhone": "62997011571",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 102.8,
-      "total": 102.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#055] Temakis Tradicionais & Especiais • Salmão, geleia de pimenta e furikake",
-          "qty": 1,
-          "price": 47.9,
-          "option": null
-        },
-        {
-          "name": "[#014] Ceviches Tradicionais • Ceviche Misto",
-          "qty": 1,
-          "price": 54.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3634,5 +3640,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T21:58:17.617Z"
+  "lastUpdated": "2026-12-19T21:59:53.079Z"
 }
