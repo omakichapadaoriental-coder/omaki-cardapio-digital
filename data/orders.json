@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-5742",
+      "createdAt": "2026-12-19T23:48:42.270Z",
+      "customerName": "Juliana",
+      "customerPhone": "11950557357",
+      "deliveryType": "delivery",
+      "address": "Rua Luiz Gonzaga, Quadra 46 lote 06",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 203.8,
+      "total": 206.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#066] Hot Rolls • Hot Roll Alho-poró",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#114] Combo Misto - 28 Peças",
+          "qty": 1,
+          "price": 138.9,
+          "option": null
+        },
+        {
+          "name": "[#161] Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+          "qty": 2,
+          "price": 8,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1899",
       "createdAt": "2026-12-19T22:57:20.616Z",
       "customerName": "JOSE OTALIBAS ROCHA FILH",
@@ -3421,48 +3455,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6500",
-      "createdAt": "2026-11-09T00:58:06.424Z",
-      "customerName": "Thaisa Lopes",
-      "customerPhone": "62996965209",
-      "deliveryType": "delivery",
-      "address": "Vila Azaleia Chales, Chalé 2 — Azaleia",
-      "neighborhood": "Azaleia",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 110.80000000000001,
-      "total": 112.80000000000001,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#048] Temakis Tradicionais & Especiais • Supremo de camarão, cebolinha, tarê, alho-poró e gergelim",
-          "qty": 1,
-          "price": 66.9,
-          "option": null
-        },
-        {
-          "name": "[#005] Guioza",
-          "qty": 1,
-          "price": 43.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1058",
-      "createdAt": "2026-12-19T23:47:10.672Z",
-      "sessionId": "sess_1797724030146",
-      "customerName": "Juliana",
-      "customerPhone": "11950557357",
-      "subtotal": 203.8,
-      "itemsCount": 4,
-      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Combo Misto - 28 Peças, 2x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-2149",
       "createdAt": "2026-12-19T23:45:17.510Z",
@@ -3662,5 +3657,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T23:47:10.672Z"
+  "lastUpdated": "2026-12-19T23:48:42.270Z"
 }
