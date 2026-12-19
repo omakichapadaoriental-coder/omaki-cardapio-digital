@@ -3453,6 +3453,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2149",
+      "createdAt": "2026-12-19T23:45:17.510Z",
+      "sessionId": "sess_1797723916726",
+      "customerName": "Juliana",
+      "customerPhone": "1950557357",
+      "subtotal": 203.8,
+      "itemsCount": 4,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Alho-poró, 1x Combo Misto - 28 Peças, 2x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
       "sessionId": "sess_1797378829054",
@@ -3640,5 +3651,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T22:57:20.617Z"
+  "lastUpdated": "2026-12-19T23:45:17.510Z"
 }
