@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8267",
+      "createdAt": "2026-12-19T21:56:30.347Z",
+      "sessionId": "sess_1797717389620",
+      "customerName": "Jaqueline",
+      "customerPhone": "62993571875",
+      "subtotal": 174.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão, 1x Combo do Guia - 30 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5623",
       "createdAt": "2026-12-15T23:53:49.449Z",
       "sessionId": "sess_1797378829054",
@@ -3634,5 +3645,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T21:44:48.757Z"
+  "lastUpdated": "2026-12-19T21:56:30.347Z"
 }
