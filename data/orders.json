@@ -3524,14 +3524,14 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-5734",
-      "createdAt": "2026-12-07T22:30:24.782Z",
-      "sessionId": "sess_1796682623710",
-      "customerName": "Douglas Eloi Santos",
+      "id": "ABN-9255",
+      "createdAt": "2026-12-19T21:40:50.261Z",
+      "sessionId": "sess_1797716449434",
+      "customerName": "Douglas",
       "customerPhone": "62998215822",
-      "subtotal": 161.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo 4 - 35 peças",
+      "subtotal": 205.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Guioza, 1x Combo 4 - 35 peças",
       "stepReached": "checkout"
     },
     {
@@ -3645,5 +3645,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-18T23:00:33.644Z"
+  "lastUpdated": "2026-12-19T21:40:50.261Z"
 }
