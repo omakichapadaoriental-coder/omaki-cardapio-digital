@@ -3459,6 +3459,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1630",
+      "createdAt": "2026-12-20T00:49:57.110Z",
+      "sessionId": "sess_1797727796234",
+      "customerName": "Laiane Lima Cantuária",
+      "customerPhone": "62996612041",
+      "subtotal": 164.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo do Guia - 30 peças, 1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-2149",
       "createdAt": "2026-12-19T23:45:17.510Z",
       "sessionId": "sess_1797723916726",
@@ -3657,5 +3668,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T00:40:19.178Z"
+  "lastUpdated": "2026-12-20T00:49:57.110Z"
 }
