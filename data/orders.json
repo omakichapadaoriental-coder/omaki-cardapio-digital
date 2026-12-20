@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-6301",
+      "createdAt": "2026-12-20T21:46:47.046Z",
+      "customerName": "Andréia",
+      "customerPhone": "62983245464",
+      "deliveryType": "delivery",
+      "address": "Rua 5 quadra 2 lote 16, Sn — Cidade alta",
+      "neighborhood": "Cidade alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 132,
+      "total": 136,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2247",
       "createdAt": "2026-12-20T00:50:27.941Z",
       "customerName": "Laiane Lima Cantuária",
@@ -3439,42 +3461,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9918",
-      "createdAt": "2026-11-13T22:43:55.019Z",
-      "customerName": "Cristiane da Paixão Fraga",
-      "customerPhone": "62998615605",
-      "deliveryType": "delivery",
-      "address": "Rua 12 de dezembro  S/N, Quadra 61 lote 01 kit — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 65.9,
-      "total": 67.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#108] Monte seu Poke (300g) • Poke Tártare de salmão com Philadelphia",
-          "qty": 1,
-          "price": 65.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-9928",
-      "createdAt": "2026-12-20T21:46:17.414Z",
-      "sessionId": "sess_1797803176581",
-      "customerName": "Andréia",
-      "customerPhone": "62983245464",
-      "subtotal": 132,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Omaki - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-2149",
       "createdAt": "2026-12-19T23:45:17.510Z",
@@ -3674,5 +3663,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T21:46:17.414Z"
+  "lastUpdated": "2026-12-20T21:46:47.047Z"
 }
