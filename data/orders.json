@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-2247",
+      "createdAt": "2026-12-20T00:50:27.941Z",
+      "customerName": "Laiane Lima Cantuária",
+      "customerPhone": "62996612041",
+      "deliveryType": "delivery",
+      "address": "Rua 12 de Dezembro, Qd .40 lote 13 — Setor Paraisinho",
+      "neighborhood": "Setor Paraisinho",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 172.9,
+      "total": 176.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#180] Combo do Guia - 30 peças",
+          "qty": 1,
+          "price": 107,
+          "option": null
+        },
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8325",
       "createdAt": "2026-12-20T00:40:19.177Z",
       "customerName": "Amanda Cardoso",
@@ -3433,42 +3461,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4855",
-      "createdAt": "2026-11-10T22:49:01.223Z",
-      "customerName": "Kell",
-      "customerPhone": "62 99975-7277",
-      "deliveryType": "delivery",
-      "address": "Rua Abílio Domingues, Qd 18 lt 16 — Novo horizonte",
-      "neighborhood": "Novo horizonte",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 144.9,
-      "total": 148.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#112] Combo Camarão - 30 Peças",
-          "qty": 1,
-          "price": 144.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1630",
-      "createdAt": "2026-12-20T00:49:57.110Z",
-      "sessionId": "sess_1797727796234",
-      "customerName": "Laiane Lima Cantuária",
-      "customerPhone": "62996612041",
-      "subtotal": 164.9,
-      "itemsCount": 2,
-      "itemsSummary": "1x Combo do Guia - 30 peças, 1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-2149",
       "createdAt": "2026-12-19T23:45:17.510Z",
@@ -3668,5 +3663,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T00:49:57.110Z"
+  "lastUpdated": "2026-12-20T00:50:27.941Z"
 }
