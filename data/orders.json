@@ -3465,6 +3465,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5337",
+      "createdAt": "2026-12-20T22:46:53.561Z",
+      "sessionId": "sess_1797806812607",
+      "customerName": "Luciana",
+      "customerPhone": "61999990312",
+      "subtotal": 64.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Kobachi — Entradas Japonesas • Sunomono, 1x Gunkans • Gunkan Alho-poró",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9858",
       "createdAt": "2026-12-20T22:19:25.089Z",
       "sessionId": "sess_1797805164265",
@@ -3696,5 +3707,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T22:19:25.089Z"
+  "lastUpdated": "2026-12-20T22:46:53.561Z"
 }
