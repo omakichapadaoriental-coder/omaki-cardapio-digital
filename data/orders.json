@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3561",
+      "createdAt": "2026-12-20T23:42:41.189Z",
+      "sessionId": "sess_1797810160419",
+      "customerName": "Leticia Albuquerque",
+      "customerPhone": "62991121563",
+      "subtotal": 164.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Philadelphia, 1x Combo Chapada - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9858",
       "createdAt": "2026-12-20T22:19:25.089Z",
       "sessionId": "sess_1797805164265",
@@ -3678,5 +3689,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T22:54:42.783Z"
+  "lastUpdated": "2026-12-20T23:42:41.190Z"
 }
