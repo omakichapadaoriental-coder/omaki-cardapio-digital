@@ -3465,6 +3465,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9858",
+      "createdAt": "2026-12-20T22:19:25.089Z",
+      "sessionId": "sess_1797805164265",
+      "customerName": "Milena Costa Ferreira Cardoso",
+      "customerPhone": "61999990695",
+      "subtotal": 144.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Hot Rolls • Hot Roll Philadelphia, 1x Uramakis Tradicionais • Uramaki Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8349",
       "createdAt": "2026-12-20T21:48:08.899Z",
       "sessionId": "sess_1797803288553",
@@ -3685,5 +3696,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-20T21:48:08.899Z"
+  "lastUpdated": "2026-12-20T22:19:25.089Z"
 }
