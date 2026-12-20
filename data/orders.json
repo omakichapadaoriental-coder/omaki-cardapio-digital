@@ -3459,6 +3459,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-7996",
+      "createdAt": "2026-12-20T00:39:52.759Z",
+      "sessionId": "sess_1797727191928",
+      "customerName": "Amanda Cardoso",
+      "customerPhone": "62996861584",
+      "subtotal": 93.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Salmão e Cebolinha, 1x Uramakis Tradicionais • Uramaki Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-2149",
       "createdAt": "2026-12-19T23:45:17.510Z",
       "sessionId": "sess_1797723916726",
@@ -3657,5 +3668,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-19T23:48:42.270Z"
+  "lastUpdated": "2026-12-20T00:39:52.759Z"
 }
