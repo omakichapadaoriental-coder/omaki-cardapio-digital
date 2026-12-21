@@ -1,6 +1,52 @@
 {
   "orders": [
     {
+      "id": "OMK-1070",
+      "createdAt": "2026-12-21T00:14:14.976Z",
+      "customerName": "Flaviani Lima",
+      "customerPhone": "61982035415",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 296.5,
+      "total": 298.5,
+      "notes": "Molho do pake a parte",
+      "items": [
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#087] Hossomakis • Shakemaki - Salmão",
+          "qty": 1,
+          "price": 44.9,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#141] Yakisoba Tradicional (400g) • Misto (carne e frango)",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#105] Monte seu Poke (300g) • Poke Imperial",
+          "qty": 1,
+          "price": 87.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5186",
       "createdAt": "2026-12-20T23:43:38.042Z",
       "customerName": "Leticia Albuquerque",
@@ -3415,54 +3461,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4956",
-      "createdAt": "2026-11-14T00:08:48.319Z",
-      "customerName": "Pamela",
-      "customerPhone": "62998638003",
-      "deliveryType": "delivery",
-      "address": "Rua Domingos Ferreira, Quadra 20 lote 03 — Novo horizonte",
-      "neighborhood": "Novo horizonte",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 132.7,
-      "total": 134.7,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#029] Gunkans • Gunkan Cebolinha",
-          "qty": 1,
-          "price": 38.9,
-          "option": null
-        },
-        {
-          "name": "[#054] Temakis Tradicionais & Especiais • Salmão e Cebolinha",
-          "qty": 1,
-          "price": 47.9,
-          "option": null
-        },
-        {
-          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5137",
-      "createdAt": "2026-12-21T00:13:38.990Z",
-      "sessionId": "sess_1797812017898",
-      "customerName": "Flaviani Lima",
-      "customerPhone": "61982035415",
-      "subtotal": 296.5,
-      "itemsCount": 5,
-      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Hossomakis • Shakemaki - Salmão, 1x Hot Rolls • Hot Roll Philadelphia, 1x Yakisoba Tradicional (400g) • Misto (carne e frango), 1x Monte seu Poke (300g) • Poke Imperial",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-9858",
       "createdAt": "2026-12-20T22:19:25.089Z",
@@ -3695,5 +3696,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-21T00:13:38.990Z"
+  "lastUpdated": "2026-12-21T00:14:14.976Z"
 }
