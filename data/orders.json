@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2534",
+      "createdAt": "2026-12-21T00:49:03.942Z",
+      "customerName": "Pedro",
+      "customerPhone": "62998010053",
+      "deliveryType": "delivery",
+      "address": "Av.ary valadao fulho, Qd 18 lt 1 — Centro",
+      "neighborhood": "Centro",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 59.9,
+      "total": 61.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#061] Big Hot • Big Hot Camarão Imperial, Philadelphia, tarê, cebolinha, gergelim",
+          "qty": 1,
+          "price": 59.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6093",
       "createdAt": "2026-12-21T00:31:28.030Z",
       "customerName": "Flaviani Lima",
@@ -3421,52 +3443,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2328",
-      "createdAt": "2026-11-15T22:46:04.561Z",
-      "customerName": "Douglas Eloi Santos",
-      "customerPhone": "62998215822",
-      "deliveryType": "delivery",
-      "address": "Rua rui barbosa qd a lt 18, 18",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 213.5,
-      "total": 215.5,
-      "notes": "Nenhuma",
-      "items": [
-        {
-          "name": "[#025] Kobachi — Entradas Japonesas • Sunomono",
-          "qty": 1,
-          "price": 24.9,
-          "option": null
-        },
-        {
-          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        },
-        {
-          "name": "[#064] Hot Rolls • Hot Philadelphia sem arroz",
-          "qty": 1,
-          "price": 56.9,
-          "option": null
-        },
-        {
-          "name": "[#004] Harumakis Crocantes • Banana com Canela e açúcar",
-          "qty": 1,
-          "price": 27.9,
-          "option": null
-        },
-        {
-          "name": "[#026] Gunkans • Gunkan Furikake",
-          "qty": 1,
-          "price": 39.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3713,5 +3689,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-21T00:31:28.030Z"
+  "lastUpdated": "2026-12-21T00:49:03.942Z"
 }
