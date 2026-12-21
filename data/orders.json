@@ -1,6 +1,52 @@
 {
   "orders": [
     {
+      "id": "OMK-6093",
+      "createdAt": "2026-12-21T00:31:28.030Z",
+      "customerName": "Flaviani Lima",
+      "customerPhone": "61982035415",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 305.5,
+      "total": 307.5,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#087] Hossomakis • Shakemaki - Salmão",
+          "qty": 1,
+          "price": 44.9,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#105] Monte seu Poke (300g) • Poke Imperial",
+          "qty": 1,
+          "price": 87.9,
+          "option": null
+        },
+        {
+          "name": "[#107] Monte seu Poke (300g) • Poke Salmão",
+          "qty": 1,
+          "price": 67.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4610",
       "createdAt": "2026-12-21T00:30:30.415Z",
       "customerName": "Anna Beatriz Ferreira Sousa",
@@ -3421,60 +3467,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2853",
-      "createdAt": "2026-11-15T20:40:20.020Z",
-      "customerName": "Jade",
-      "customerPhone": "62996753587",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 205.6,
-      "total": 207.6,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        },
-        {
-          "name": "[#065] Hot Rolls • Hot Roll Couve crispy",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        },
-        {
-          "name": "[#041] Uramaki elegância do oriente",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        },
-        {
-          "name": "[#066] Hot Rolls • Hot Roll Alho-poró",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-9380",
-      "createdAt": "2026-12-21T00:30:59.649Z",
-      "sessionId": "sess_1797813059291",
-      "customerName": "Flaviani Lima",
-      "customerPhone": "61982035415",
-      "subtotal": 305.5,
-      "itemsCount": 5,
-      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Hossomakis • Shakemaki - Salmão, 1x Hot Rolls • Hot Roll Philadelphia, 1x Monte seu Poke (300g) • Poke Imperial, 1x Monte seu Poke (300g) • Poke Salmão",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8740",
       "createdAt": "2026-12-21T00:30:14.832Z",
@@ -3718,5 +3713,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-21T00:30:59.649Z"
+  "lastUpdated": "2026-12-21T00:31:28.030Z"
 }
