@@ -3465,6 +3465,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9380",
+      "createdAt": "2026-12-21T00:30:59.649Z",
+      "sessionId": "sess_1797813059291",
+      "customerName": "Flaviani Lima",
+      "customerPhone": "61982035415",
+      "subtotal": 305.5,
+      "itemsCount": 5,
+      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Hossomakis • Shakemaki - Salmão, 1x Hot Rolls • Hot Roll Philadelphia, 1x Monte seu Poke (300g) • Poke Imperial, 1x Monte seu Poke (300g) • Poke Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8740",
       "createdAt": "2026-12-21T00:30:14.832Z",
       "sessionId": "sess_1797813014068",
@@ -3707,5 +3718,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-21T00:30:30.415Z"
+  "lastUpdated": "2026-12-21T00:30:59.649Z"
 }
