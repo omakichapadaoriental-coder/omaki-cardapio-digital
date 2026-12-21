@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-4610",
+      "createdAt": "2026-12-21T00:30:30.415Z",
+      "customerName": "Anna Beatriz Ferreira Sousa",
+      "customerPhone": "62999656231",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 276.7,
+      "total": 280.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1070",
       "createdAt": "2026-12-21T00:14:14.976Z",
       "customerName": "Flaviani Lima",
@@ -3421,60 +3461,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-1138",
-      "createdAt": "2026-11-14T00:22:42.853Z",
-      "customerName": "Charles Leal Coragem",
-      "customerPhone": "62996723524",
-      "deliveryType": "delivery",
-      "address": "Rua Palipalã, 95 — Centro",
-      "neighborhood": "Centro",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 469.6,
-      "total": 473.6,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#113] Combo Joy - 28 Peças",
-          "qty": 1,
-          "price": 136.9,
-          "option": null
-        },
-        {
-          "name": "[#111] Camarão Imperial - 25 Peças",
-          "qty": 1,
-          "price": 138.9,
-          "option": null
-        },
-        {
-          "name": "[#037] Sashimis Especiais • Sashimi Mistério do Chef",
-          "qty": 1,
-          "price": 54.9,
-          "option": null
-        },
-        {
-          "name": "[#114] Combo Misto - 28 Peças",
-          "qty": 1,
-          "price": 138.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5834",
-      "createdAt": "2026-12-21T00:30:27.697Z",
-      "sessionId": "sess_1797813027451",
-      "customerName": "Anna Beatriz Ferreira Sousa",
-      "customerPhone": "62999656231",
-      "subtotal": 276.7,
-      "itemsCount": 4,
-      "itemsSummary": "1x Combo Omaki - 40 peças, 1x Hot Rolls • Hot Roll Philadelphia, 1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Temakis Tradicionais & Especiais • Hot Philadelphia",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8740",
       "createdAt": "2026-12-21T00:30:14.832Z",
@@ -3718,5 +3707,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-21T00:30:27.697Z"
+  "lastUpdated": "2026-12-21T00:30:30.415Z"
 }
