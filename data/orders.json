@@ -3435,6 +3435,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-7897",
+      "createdAt": "2026-12-22T23:47:57.225Z",
+      "sessionId": "sess_1797983275729",
+      "customerName": "Letícia Vieira Barbosa",
+      "customerPhone": "62999584947",
+      "subtotal": 56.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Hot Rolls • Hot Philadelphia sem arroz",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
       "sessionId": "sess_1797893953400",
@@ -3688,5 +3699,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-22T22:51:22.920Z"
+  "lastUpdated": "2026-12-22T23:47:57.225Z"
 }
