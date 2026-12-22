@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-1384",
+      "createdAt": "2026-12-22T22:51:22.920Z",
+      "customerName": "Fernanda L.",
+      "customerPhone": "51995042052",
+      "deliveryType": "delivery",
+      "address": "Rua Cândido Paulino, Qd 20 Lt 07 — Eldorado",
+      "neighborhood": "Eldorado",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 78.9,
+      "total": 80.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#106] Monte seu Poke (300g) • Poke Salmão, flor de sal, azeite trufado e limão",
+          "qty": 1,
+          "price": 78.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2961",
       "createdAt": "2026-12-22T20:27:14.951Z",
       "customerName": "Ana Clara Couto",
@@ -3409,42 +3431,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8656",
-      "createdAt": "2026-11-15T23:07:04.190Z",
-      "customerName": "VERA LUCIA MARIANO DE SOUSA",
-      "customerPhone": "61999898471",
-      "deliveryType": "delivery",
-      "address": "Rua 02, Quadra 02 lote 02 — Setor Planalto",
-      "neighborhood": "Setor Planalto",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 144.9,
-      "total": 147.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#113] Combo Joy - 28 Peças",
-          "qty": 1,
-          "price": 136.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-4275",
-      "createdAt": "2026-12-22T22:51:14.500Z",
-      "sessionId": "sess_1797979873651",
-      "customerName": "Fernanda L.",
-      "customerPhone": "51995042052",
-      "subtotal": 78.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Monte seu Poke (300g) • Poke Salmão, flor de sal, azeite trufado e limão",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
@@ -3699,5 +3688,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-22T22:51:14.500Z"
+  "lastUpdated": "2026-12-22T22:51:22.920Z"
 }
