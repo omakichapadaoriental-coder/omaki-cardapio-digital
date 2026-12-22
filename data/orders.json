@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4443",
+      "createdAt": "2026-12-22T23:48:20.572Z",
+      "customerName": "Letícia Vieira Barbosa",
+      "customerPhone": "62999584947",
+      "deliveryType": "delivery",
+      "address": "Rua araticum,cidade Alta Q2, L 29, Q,2 — Cidade Alta",
+      "neighborhood": "Cidade Alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 56.9,
+      "total": 58.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#064] Hot Rolls • Hot Philadelphia sem arroz",
+          "qty": 1,
+          "price": 56.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-1384",
       "createdAt": "2026-12-22T22:51:22.920Z",
       "customerName": "Fernanda L.",
@@ -3409,42 +3431,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8020",
-      "createdAt": "2026-11-15T23:07:05.605Z",
-      "customerName": "VERA LUCIA MARIANO DE SOUSA",
-      "customerPhone": "61999898471",
-      "deliveryType": "delivery",
-      "address": "Rua 02, Quadra 02 lote 02 — Setor Planalto",
-      "neighborhood": "Setor Planalto",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 144.9,
-      "total": 147.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#113] Combo Joy - 28 Peças",
-          "qty": 1,
-          "price": 136.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-7897",
-      "createdAt": "2026-12-22T23:47:57.225Z",
-      "sessionId": "sess_1797983275729",
-      "customerName": "Letícia Vieira Barbosa",
-      "customerPhone": "62999584947",
-      "subtotal": 56.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Hot Rolls • Hot Philadelphia sem arroz",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
@@ -3699,5 +3688,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-22T23:47:57.225Z"
+  "lastUpdated": "2026-12-22T23:48:20.572Z"
 }
