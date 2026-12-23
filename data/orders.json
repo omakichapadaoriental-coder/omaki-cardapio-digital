@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-1338",
+      "createdAt": "2026-12-23T01:08:53.652Z",
+      "customerName": "CHIARA C S M RODRIGUES",
+      "customerPhone": "62996903011",
+      "deliveryType": "delivery",
+      "address": "Rua Leopoldo Rodrigues, Qd 46 LT 07 Casa 3 — Novo Horizonte",
+      "neighborhood": "Novo Horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 173.8,
+      "total": 176.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#117] Combo Hossomaki - 28 Peças",
+          "qty": 1,
+          "price": 126.9,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6279",
       "createdAt": "2026-12-23T01:07:30.129Z",
       "customerName": "Chiara Chistina Santos de Miranda Rodrigues",
@@ -3415,48 +3443,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9842",
-      "createdAt": "2026-11-16T23:37:31.528Z",
-      "customerName": "Deisiane",
-      "customerPhone": "62999716116",
-      "deliveryType": "delivery",
-      "address": "Rua Francisco Salermo, Quadra 66 número 14 — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 178.8,
-      "total": 182.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#116] Combo Hot - 30 Peças",
-          "qty": 1,
-          "price": 129.9,
-          "option": null
-        },
-        {
-          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5985",
-      "createdAt": "2026-12-23T01:08:48.710Z",
-      "sessionId": "sess_1797988126717",
-      "customerName": "CHIARA C S M RODRIGUES",
-      "customerPhone": "62996903011",
-      "subtotal": 173.8,
-      "itemsCount": 2,
-      "itemsSummary": "1x Combo Hossomaki - 28 Peças, 1x Hot Rolls • Hot Roll Philadelphia",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
@@ -3711,5 +3700,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T01:08:48.710Z"
+  "lastUpdated": "2026-12-23T01:08:53.652Z"
 }
