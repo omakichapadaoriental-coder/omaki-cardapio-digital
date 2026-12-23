@@ -3453,6 +3453,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9717",
+      "createdAt": "2026-12-23T23:49:16.127Z",
+      "sessionId": "sess_1798069755097",
+      "customerName": "Edvaldo jr",
+      "customerPhone": "62992706015",
+      "subtotal": 58.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4575",
       "createdAt": "2026-12-23T22:50:28.680Z",
       "sessionId": "sess_1798066228798",
@@ -3717,5 +3728,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T22:50:28.680Z"
+  "lastUpdated": "2026-12-23T23:49:16.127Z"
 }
