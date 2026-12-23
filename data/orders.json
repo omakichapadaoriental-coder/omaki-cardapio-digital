@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3548",
+      "createdAt": "2026-12-23T00:19:52.438Z",
+      "sessionId": "sess_1797985192065",
+      "customerName": "Pamela",
+      "customerPhone": "62998638003",
+      "subtotal": 144.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Gunkans • Gunkan Cebolinha, 1x Temakis Tradicionais & Especiais • Salmão e Cebolinha",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
       "sessionId": "sess_1797893953400",
@@ -3700,5 +3711,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T00:14:56.019Z"
+  "lastUpdated": "2026-12-23T00:19:52.438Z"
 }
