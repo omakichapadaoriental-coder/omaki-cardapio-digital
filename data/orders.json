@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-5200",
+      "createdAt": "2026-12-23T23:49:20.679Z",
+      "customerName": "Edvaldo jr",
+      "customerPhone": "62992706015",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 58.9,
+      "total": 60.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9807",
       "createdAt": "2026-12-23T21:36:25.574Z",
       "customerName": "Júlia",
@@ -3427,42 +3449,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9032",
-      "createdAt": "2026-11-17T23:33:40.367Z",
-      "customerName": "Luiz Carlos",
-      "customerPhone": "62996633382",
-      "deliveryType": "delivery",
-      "address": "Rua São Jorge, Quadra 54 lote 5 — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 132,
-      "total": 136,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#177] Combo Omaki - 40 peças",
-          "qty": 1,
-          "price": 132,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-9717",
-      "createdAt": "2026-12-23T23:49:16.127Z",
-      "sessionId": "sess_1798069755097",
-      "customerName": "Edvaldo jr",
-      "customerPhone": "62992706015",
-      "subtotal": 58.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4575",
       "createdAt": "2026-12-23T22:50:28.680Z",
@@ -3728,5 +3717,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T23:49:16.127Z"
+  "lastUpdated": "2026-12-23T23:49:20.679Z"
 }
