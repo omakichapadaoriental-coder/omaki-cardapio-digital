@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-5266",
+      "createdAt": "2026-12-23T00:14:56.019Z",
+      "customerName": "Rafael Escalante",
+      "customerPhone": "61993811855",
+      "deliveryType": "delivery",
+      "address": "Rua Geraldo Soares, Qd 44 lote 9 — Novo Horizonte",
+      "neighborhood": "Novo Horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 274.9,
+      "total": 278.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#112] Combo Camarão - 30 Peças",
+          "qty": 1,
+          "price": 144.9,
+          "option": null
+        },
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        },
+        {
+          "name": "[#163] Refrigerantes, Águas & Energético • Guaraná 350ml",
+          "qty": 2,
+          "price": 6,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4443",
       "createdAt": "2026-12-22T23:48:20.572Z",
       "customerName": "Letícia Vieira Barbosa",
@@ -3409,42 +3443,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9963",
-      "createdAt": "2026-11-15T23:07:09.588Z",
-      "customerName": "VERA LUCIA MARIANO DE SOUSA",
-      "customerPhone": "61999898471",
-      "deliveryType": "delivery",
-      "address": "Rua 02, Quadra 02 lote 02 — Setor Planalto",
-      "neighborhood": "Setor Planalto",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 144.9,
-      "total": 147.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#113] Combo Joy - 28 Peças",
-          "qty": 1,
-          "price": 136.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-8359",
-      "createdAt": "2026-12-23T00:06:26.629Z",
-      "sessionId": "sess_1797984385794",
-      "customerName": "Rafael Escalante",
-      "customerPhone": "61993811855",
-      "subtotal": 262.9,
-      "itemsCount": 2,
-      "itemsSummary": "1x Combo Camarão - 30 Peças, 1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
@@ -3699,5 +3700,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T00:06:26.629Z"
+  "lastUpdated": "2026-12-23T00:14:56.019Z"
 }
