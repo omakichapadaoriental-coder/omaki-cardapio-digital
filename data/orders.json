@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5985",
+      "createdAt": "2026-12-23T01:08:48.710Z",
+      "sessionId": "sess_1797988126717",
+      "customerName": "CHIARA C S M RODRIGUES",
+      "customerPhone": "62996903011",
+      "subtotal": 173.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Hossomaki - 28 Peças, 1x Hot Rolls • Hot Roll Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
       "sessionId": "sess_1797893953400",
@@ -3700,5 +3711,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T01:07:30.129Z"
+  "lastUpdated": "2026-12-23T01:08:48.710Z"
 }
