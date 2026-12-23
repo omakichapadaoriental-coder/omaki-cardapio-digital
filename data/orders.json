@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3657",
+      "createdAt": "2026-12-23T21:36:21.871Z",
+      "sessionId": "sess_1798061781220",
+      "customerName": "Júlia",
+      "customerPhone": "62996838747",
+      "subtotal": 351.29999999999995,
+      "itemsCount": 7,
+      "itemsSummary": "4x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 3x Temakis Tradicionais & Especiais • Salmão e Cebolinha",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5729",
       "createdAt": "2026-12-21T22:59:14.215Z",
       "sessionId": "sess_1797893953400",
@@ -3700,5 +3711,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-23T01:08:53.652Z"
+  "lastUpdated": "2026-12-23T21:36:21.871Z"
 }
