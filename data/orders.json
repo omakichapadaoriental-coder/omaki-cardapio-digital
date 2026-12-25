@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-9660",
+      "createdAt": "2026-12-25T23:37:57.933Z",
+      "customerName": "Marcela Trotte",
+      "customerPhone": "21988962308",
+      "deliveryType": "delivery",
+      "address": "Alameda dos Cristais, Sem número — Quadra 10 lote 3",
+      "neighborhood": "Quadra 10 lote 3",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5200",
       "createdAt": "2026-12-23T23:49:20.679Z",
       "customerName": "Edvaldo jr",
@@ -3421,48 +3443,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4450",
-      "createdAt": "2026-11-17T23:49:32.719Z",
-      "customerName": "Luna",
-      "customerPhone": "6296073034",
-      "deliveryType": "delivery",
-      "address": "Luna, Lt18 — Novo horizonte",
-      "neighborhood": "Novo horizonte",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 184.8,
-      "total": 188.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#116] Combo Hot - 30 Peças",
-          "qty": 1,
-          "price": 129.9,
-          "option": null
-        },
-        {
-          "name": "[#016] Camarão Imperial Crocante • Camarão crocante, Philadelphia, tarê e cebolinha",
-          "qty": 1,
-          "price": 54.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-6148",
-      "createdAt": "2026-12-25T23:37:41.927Z",
-      "sessionId": "sess_1798241861103",
-      "customerName": "Marcela Trotte",
-      "customerPhone": "21988962308",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4575",
       "createdAt": "2026-12-23T22:50:28.680Z",
@@ -3728,5 +3711,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-25T23:37:41.927Z"
+  "lastUpdated": "2026-12-25T23:37:57.933Z"
 }
