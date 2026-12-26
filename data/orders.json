@@ -3387,6 +3387,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5452",
+      "createdAt": "2026-12-26T22:36:11.067Z",
+      "sessionId": "sess_1798324570178",
+      "customerName": "Carolina Goncalves",
+      "customerPhone": "62996125782",
+      "subtotal": 120.69999999999999,
+      "itemsCount": 3,
+      "itemsSummary": "1x Sashimis Tradicionais • Sashimi de Salmão, 1x Hossomakis • Hossomaki Salmão e Philadelphia, 1x Niguiris • Niguiri de Salmão",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3662,5 +3673,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-26T22:20:01.963Z"
+  "lastUpdated": "2026-12-26T22:36:11.067Z"
 }
