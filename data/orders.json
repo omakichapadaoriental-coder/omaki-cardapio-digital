@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-8279",
+      "createdAt": "2026-12-26T22:36:24.846Z",
+      "customerName": "Carolina Goncalves",
+      "customerPhone": "62996125782",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 120.69999999999999,
+      "total": 122.69999999999999,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#071] Sashimis Tradicionais • Sashimi de Salmão",
+          "qty": 1,
+          "price": 38.9,
+          "option": null
+        },
+        {
+          "name": "[#086] Hossomakis • Hossomaki Salmão e Philadelphia",
+          "qty": 1,
+          "price": 45.9,
+          "option": null
+        },
+        {
+          "name": "[#102] Niguiris • Niguiri de Salmão",
+          "qty": 1,
+          "price": 35.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3669",
       "createdAt": "2026-12-26T21:42:05.666Z",
       "customerName": "Luca Mares",
@@ -3361,42 +3395,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6548",
-      "createdAt": "2026-11-21T01:09:54.120Z",
-      "customerName": "Pamela",
-      "customerPhone": "62998638003",
-      "deliveryType": "delivery",
-      "address": "Rua Domingos Ferreira quadra 20 lote 03, 20 — Novo horizonte",
-      "neighborhood": "Novo horizonte",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 47.9,
-      "total": 47.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#054] Temakis Tradicionais & Especiais • Salmão e Cebolinha",
-          "qty": 1,
-          "price": 47.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5452",
-      "createdAt": "2026-12-26T22:36:11.067Z",
-      "sessionId": "sess_1798324570178",
-      "customerName": "Carolina Goncalves",
-      "customerPhone": "62996125782",
-      "subtotal": 120.69999999999999,
-      "itemsCount": 3,
-      "itemsSummary": "1x Sashimis Tradicionais • Sashimi de Salmão, 1x Hossomakis • Hossomaki Salmão e Philadelphia, 1x Niguiris • Niguiri de Salmão",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
@@ -3673,5 +3674,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-26T22:36:11.067Z"
+  "lastUpdated": "2026-12-26T22:36:24.846Z"
 }
