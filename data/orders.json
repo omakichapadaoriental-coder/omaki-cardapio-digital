@@ -3423,6 +3423,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2804",
+      "createdAt": "2026-12-26T21:41:56.839Z",
+      "sessionId": "sess_1798321314576",
+      "customerName": "Luca Mares",
+      "customerPhone": "61995174232",
+      "subtotal": 196.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Combo Misto - 28 Peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4575",
       "createdAt": "2026-12-23T22:50:28.680Z",
       "sessionId": "sess_1798066228798",
@@ -3687,5 +3698,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-26T21:11:46.058Z"
+  "lastUpdated": "2026-12-26T21:41:56.839Z"
 }
