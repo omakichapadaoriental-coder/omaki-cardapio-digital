@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-7855",
+      "createdAt": "2026-12-26T21:11:46.058Z",
+      "customerName": "Klayver Lucio Santos Pinto",
+      "customerPhone": "62998442382",
+      "deliveryType": "delivery",
+      "address": "Rua 7 quadra 11 lote 9, 9 — Cidade alta",
+      "neighborhood": "Cidade alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 132,
+      "total": 136,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#177] Combo Omaki - 40 peças",
+          "qty": 1,
+          "price": 132,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4593",
       "createdAt": "2026-12-26T21:10:49.788Z",
       "customerName": "Klayver Lucio Santos Pinto",
@@ -3397,28 +3419,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8187",
-      "createdAt": "2026-11-20T01:05:04.911Z",
-      "customerName": "Andrea",
-      "customerPhone": "62997013912",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Cartão de Débito",
-      "changeFor": "",
-      "subtotal": 48.9,
-      "total": 50.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#067] Hot Rolls • Hot Roll Camarão",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3687,5 +3687,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-26T21:10:49.788Z"
+  "lastUpdated": "2026-12-26T21:11:46.058Z"
 }
