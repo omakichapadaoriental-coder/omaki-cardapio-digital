@@ -3447,6 +3447,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2795",
+      "createdAt": "2026-12-26T21:10:39.834Z",
+      "sessionId": "sess_1798319438671",
+      "customerName": "Klayver Lucio Santos Pinto",
+      "customerPhone": "62998442382",
+      "subtotal": 132,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Omaki - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4575",
       "createdAt": "2026-12-23T22:50:28.680Z",
       "sessionId": "sess_1798066228798",
@@ -3711,5 +3722,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-25T23:37:57.933Z"
+  "lastUpdated": "2026-12-26T21:10:39.834Z"
 }
