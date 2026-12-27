@@ -3417,6 +3417,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1498",
+      "createdAt": "2026-12-27T23:03:11.571Z",
+      "sessionId": "sess_1798412590818",
+      "customerName": "Rafael Escalante",
+      "customerPhone": "61993811855",
+      "subtotal": 164.9,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Chapada - 40 peças, 1x Temakis Tradicionais & Especiais • Salmão e alho-poró",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3692,5 +3703,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-27T22:58:44.170Z"
+  "lastUpdated": "2026-12-27T23:03:11.571Z"
 }
