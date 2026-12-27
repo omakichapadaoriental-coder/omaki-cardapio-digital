@@ -3399,6 +3399,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6510",
+      "createdAt": "2026-12-27T22:30:47.289Z",
+      "sessionId": "sess_1798410646397",
+      "customerName": "Caroline donhas",
+      "customerPhone": "62981193224",
+      "subtotal": 95.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Couve crispy, 1x Temakis Tradicionais & Especiais • Salmão e alho-poró",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3674,5 +3685,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-26T22:36:24.846Z"
+  "lastUpdated": "2026-12-27T22:30:47.289Z"
 }
