@@ -3417,6 +3417,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3748",
+      "createdAt": "2026-12-27T22:56:02.001Z",
+      "sessionId": "sess_1798412161262",
+      "customerName": "Tainá Damasceno",
+      "customerPhone": "61999966203",
+      "subtotal": 407.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Combo 4 - 35 peças, 1x Combo Hossomaki - 28 Peças, 1x Combo Oriental - 36 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3692,5 +3703,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-27T22:48:11.825Z"
+  "lastUpdated": "2026-12-27T22:56:02.001Z"
 }
