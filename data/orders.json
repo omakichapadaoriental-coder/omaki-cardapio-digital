@@ -3405,6 +3405,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-3280",
+      "createdAt": "2026-12-27T22:44:37.305Z",
+      "sessionId": "sess_1798411476383",
+      "customerName": "ANDREA SEGGER",
+      "customerPhone": "62982050048",
+      "subtotal": 157.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Ceviches Tradicionais • Ceviche de Salmão, 1x Hot Rolls • Hot Roll Philadelphia, 1x Yakisoba Tradicional (400g) • Frango",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3680,5 +3691,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-27T22:30:51.883Z"
+  "lastUpdated": "2026-12-27T22:44:37.305Z"
 }
