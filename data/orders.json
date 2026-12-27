@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-4530",
+      "createdAt": "2026-12-27T22:48:11.825Z",
+      "customerName": "ANDREA SEGGER",
+      "customerPhone": "62982050048",
+      "deliveryType": "delivery",
+      "address": "Rua Francisco Salermo , 203, Q.65 — Paraisinho",
+      "neighborhood": "Paraisinho",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 157.7,
+      "total": 159.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#013] Ceviches Tradicionais • Ceviche de Salmão",
+          "qty": 1,
+          "price": 55.9,
+          "option": null
+        },
+        {
+          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
+          "qty": 1,
+          "price": 46.9,
+          "option": null
+        },
+        {
+          "name": "[#143] Yakisoba Tradicional (400g) • Frango",
+          "qty": 1,
+          "price": 54.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8854",
       "createdAt": "2026-12-27T22:30:51.883Z",
       "customerName": "Caroline donhas",
@@ -3379,42 +3413,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2729",
-      "createdAt": "2026-11-21T23:08:18.831Z",
-      "customerName": "Cristiane da Paixão Fraga",
-      "customerPhone": "62998615605",
-      "deliveryType": "delivery",
-      "address": "Rua 12 de dezembro  S/N, Qd 61  lote 01 kit — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 65.9,
-      "total": 67.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#108] Monte seu Poke (300g) • Poke Tártare de salmão com Philadelphia",
-          "qty": 1,
-          "price": 65.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-3280",
-      "createdAt": "2026-12-27T22:44:37.305Z",
-      "sessionId": "sess_1798411476383",
-      "customerName": "ANDREA SEGGER",
-      "customerPhone": "62982050048",
-      "subtotal": 157.7,
-      "itemsCount": 3,
-      "itemsSummary": "1x Ceviches Tradicionais • Ceviche de Salmão, 1x Hot Rolls • Hot Roll Philadelphia, 1x Yakisoba Tradicional (400g) • Frango",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
@@ -3691,5 +3692,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-27T22:44:37.305Z"
+  "lastUpdated": "2026-12-27T22:48:11.825Z"
 }
