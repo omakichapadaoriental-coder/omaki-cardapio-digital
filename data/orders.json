@@ -3429,6 +3429,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-6506",
+      "createdAt": "2026-12-28T21:52:01.138Z",
+      "sessionId": "sess_1798494720389",
+      "customerName": "Jose Antônio Freitas Lapa",
+      "customerPhone": "81999248683",
+      "subtotal": 206.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Combo Camarão - 30 Peças, 1x Monte seu Poke (300g) • Poke Shimeji",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3704,5 +3715,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:35:21.883Z"
+  "lastUpdated": "2026-12-28T21:52:01.138Z"
 }
