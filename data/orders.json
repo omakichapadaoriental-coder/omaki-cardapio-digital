@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-6723",
+      "createdAt": "2026-12-28T00:35:21.883Z",
+      "customerName": "Cassielly Moreira de Lima",
+      "customerPhone": "62999975321",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 105.8,
+      "total": 107.8,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#054] Temakis Tradicionais & Especiais • Salmão e Cebolinha",
+          "qty": 1,
+          "price": 47.9,
+          "option": null
+        },
+        {
+          "name": "[#063] Big Hot • Big Hot Salmão, Philadelphia, tarê, cebolinha, alho-poró",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7468",
       "createdAt": "2026-12-28T00:34:57.349Z",
       "customerName": "Cassielly Moreira de Lima",
@@ -3397,28 +3425,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9487",
-      "createdAt": "2026-11-23T22:36:34.559Z",
-      "customerName": "JOYCE ESTEVES",
-      "customerPhone": "13981619850",
-      "deliveryType": "delivery",
-      "address": "RUA DAS SUCUPIRAS, Qd 07 lote 19 — Setor planalto",
-      "neighborhood": "Setor planalto",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 46.9,
-      "total": 46.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#056] Temakis Tradicionais & Especiais • Salmão e alho-poró",
-          "qty": 1,
-          "price": 46.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3698,5 +3704,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:34:57.349Z"
+  "lastUpdated": "2026-12-28T00:35:21.883Z"
 }
