@@ -3417,6 +3417,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5083",
+      "createdAt": "2026-12-28T00:22:13.091Z",
+      "sessionId": "sess_1798417331295",
+      "customerName": "Marivone Alves dos Santos",
+      "customerPhone": "62999986484",
+      "subtotal": 71.9,
+      "itemsCount": 3,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml, 1x Refrigerantes, Águas & Energético • Guaraná 350ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3692,5 +3703,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:04:33.632Z"
+  "lastUpdated": "2026-12-28T00:22:13.091Z"
 }
