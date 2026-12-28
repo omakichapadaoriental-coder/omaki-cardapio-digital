@@ -3405,6 +3405,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5284",
+      "createdAt": "2026-12-28T00:03:11.440Z",
+      "sessionId": "sess_1798416190054",
+      "customerName": "Raquel",
+      "customerPhone": "62999674755",
+      "subtotal": 106.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Hot Rolls • Hot Roll Couve crispy, 1x Refrigerantes, Águas & Energético • Coca Cola Lata 310ml, 1x Uramakis Tradicionais • Uramaki Camarão imperial",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3680,5 +3691,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-27T23:10:42.356Z"
+  "lastUpdated": "2026-12-28T00:03:11.440Z"
 }
