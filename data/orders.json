@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-7160",
+      "createdAt": "2026-12-28T00:25:07.100Z",
+      "customerName": "Gustavo de moura",
+      "customerPhone": "62982029109",
+      "deliveryType": "delivery",
+      "address": "Rua Abílio Domingues, Qd 19 lt 19 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 48.9,
+      "total": 48.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7369",
       "createdAt": "2026-12-28T00:22:49.555Z",
       "customerName": "Marivone Alves dos Santos",
@@ -3397,42 +3419,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2605",
-      "createdAt": "2026-11-22T23:49:42.671Z",
-      "customerName": "Giselen De Oliveira",
-      "customerPhone": "6299701131",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 58.9,
-      "total": 60.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-4927",
-      "createdAt": "2026-12-28T00:24:43.032Z",
-      "sessionId": "sess_1798417481468",
-      "customerName": "Gustavo de moura",
-      "customerPhone": "62982029109",
-      "subtotal": 48.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
@@ -3709,5 +3698,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:24:43.032Z"
+  "lastUpdated": "2026-12-28T00:25:07.100Z"
 }
