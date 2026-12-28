@@ -3423,6 +3423,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-4927",
+      "createdAt": "2026-12-28T00:24:43.032Z",
+      "sessionId": "sess_1798417481468",
+      "customerName": "Gustavo de moura",
+      "customerPhone": "62982029109",
+      "subtotal": 48.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
       "sessionId": "sess_1798323601155",
@@ -3698,5 +3709,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:22:49.555Z"
+  "lastUpdated": "2026-12-28T00:24:43.032Z"
 }
