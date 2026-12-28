@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-7369",
+      "createdAt": "2026-12-28T00:22:49.555Z",
+      "customerName": "Marivone Alves dos Santos",
+      "customerPhone": "62999986484",
+      "deliveryType": "delivery",
+      "address": "Rua Joaquim de Almeida 110 Centro ao lado da loja star modas, Qd 18 lote 9 — Centro",
+      "neighborhood": "Centro",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 71.9,
+      "total": 71.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#052] Temakis Tradicionais & Especiais • Hot Philadelphia",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        },
+        {
+          "name": "[#163] Refrigerantes, Águas & Energético • Guaraná 350ml",
+          "qty": 1,
+          "price": 6,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-8905",
       "createdAt": "2026-12-28T00:04:33.632Z",
       "customerName": "Raquel",
@@ -3385,48 +3419,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8231",
-      "createdAt": "2026-11-22T23:48:52.928Z",
-      "customerName": "Giselen De Oliveira",
-      "customerPhone": "6299701131",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 188.8,
-      "total": 192.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#116] Combo Hot - 30 Peças",
-          "qty": 1,
-          "price": 129.9,
-          "option": null
-        },
-        {
-          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5083",
-      "createdAt": "2026-12-28T00:22:13.091Z",
-      "sessionId": "sess_1798417331295",
-      "customerName": "Marivone Alves dos Santos",
-      "customerPhone": "62999986484",
-      "subtotal": 71.9,
-      "itemsCount": 3,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Hot Philadelphia, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml, 1x Refrigerantes, Águas & Energético • Guaraná 350ml",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-9508",
       "createdAt": "2026-12-26T22:20:01.963Z",
@@ -3703,5 +3698,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-28T00:22:13.091Z"
+  "lastUpdated": "2026-12-28T00:22:49.555Z"
 }
