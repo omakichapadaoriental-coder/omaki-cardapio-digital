@@ -3435,6 +3435,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-2371",
+      "createdAt": "2026-12-29T23:16:35.926Z",
+      "sessionId": "sess_1798586194194",
+      "customerName": "LUIZ CARLOS V SILVA",
+      "customerPhone": "62996633382",
+      "subtotal": 144.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Camarão - 30 Peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4892",
       "createdAt": "2026-12-29T00:43:34.511Z",
       "sessionId": "sess_1798505012058",
@@ -3721,5 +3732,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T22:48:37.624Z"
+  "lastUpdated": "2026-12-29T23:16:35.926Z"
 }
