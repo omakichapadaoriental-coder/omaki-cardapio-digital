@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-2130",
+      "createdAt": "2026-12-29T22:48:37.624Z",
+      "customerName": "Daniel Chaves",
+      "customerPhone": "62999165654",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 161.7,
+      "total": 163.7,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#005] Guioza",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        },
+        {
+          "name": "[#041] Uramaki elegância do oriente",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#141] Yakisoba Tradicional (400g) • Misto (carne e frango)",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5644",
       "createdAt": "2026-12-29T22:35:24.030Z",
       "customerName": "Sandeesh",
@@ -3397,42 +3431,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8609",
-      "createdAt": "2026-11-25T00:12:09.065Z",
-      "customerName": "Paulla Jezuino",
-      "customerPhone": "61991191073",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 118,
-      "total": 122,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#178] Combo Chapada - 40 peças",
-          "qty": 1,
-          "price": 118,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-6795",
-      "createdAt": "2026-12-29T22:48:29.183Z",
-      "sessionId": "sess_1798584508546",
-      "customerName": "Daniel Chaves",
-      "customerPhone": "62999165654",
-      "subtotal": 161.7,
-      "itemsCount": 3,
-      "itemsSummary": "1x Guioza, 1x Uramaki elegância do oriente, 1x Yakisoba Tradicional (400g) • Misto (carne e frango)",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4892",
       "createdAt": "2026-12-29T00:43:34.511Z",
@@ -3720,5 +3721,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T22:48:29.183Z"
+  "lastUpdated": "2026-12-29T22:48:37.624Z"
 }
