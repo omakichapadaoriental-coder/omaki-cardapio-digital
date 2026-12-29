@@ -1,6 +1,34 @@
 {
   "orders": [
     {
+      "id": "OMK-6890",
+      "createdAt": "2026-12-29T22:27:55.306Z",
+      "customerName": "Sandeesh",
+      "customerPhone": "61993451414",
+      "deliveryType": "delivery",
+      "address": "Rua das mangabeiras quadra 07 lote 08, Quadra 07 lote 08 — Setor planalto",
+      "neighborhood": "Setor planalto",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 74.9,
+      "total": 76.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#141] Yakisoba Tradicional (400g) • Misto (carne e frango)",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 2,
+          "price": 8,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4291",
       "createdAt": "2026-12-29T00:36:54.054Z",
       "customerName": "Jr",
@@ -3379,48 +3407,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-1743",
-      "createdAt": "2026-11-23T23:51:24.563Z",
-      "customerName": "Victor Rodrigues de Freitas",
-      "customerPhone": "11936185957",
-      "deliveryType": "delivery",
-      "address": "Rua das Perdizes Quadra 4 Lote 4, Alto Paraíso de Goiás, Goiás, Quadra 4 Lote 4 — 73770-000",
-      "neighborhood": "73770-000",
-      "paymentMethod": "Cartão de Débito",
-      "changeFor": "",
-      "subtotal": 84.80000000000001,
-      "total": 86.80000000000001,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#107] Monte seu Poke (300g) • Poke Salmão",
-          "qty": 1,
-          "price": 67.9,
-          "option": null
-        },
-        {
-          "name": "[#151] Sucos Naturais & Polpa de Fruta (330ml) • Suco Natural de Laranja",
-          "qty": 1,
-          "price": 16.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5989",
-      "createdAt": "2026-12-29T22:27:20.010Z",
-      "sessionId": "sess_1798583239216",
-      "customerName": "Sandeesh",
-      "customerPhone": "61993451414",
-      "subtotal": 74.9,
-      "itemsCount": 3,
-      "itemsSummary": "1x Yakisoba Tradicional (400g) • Misto (carne e frango), 2x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4892",
       "createdAt": "2026-12-29T00:43:34.511Z",
@@ -3708,5 +3697,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T22:27:20.010Z"
+  "lastUpdated": "2026-12-29T22:27:55.306Z"
 }
