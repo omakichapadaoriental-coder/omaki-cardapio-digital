@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-8619",
+      "createdAt": "2026-12-29T23:19:24.282Z",
+      "customerName": "Edavldo jr",
+      "customerPhone": "62992706015",
+      "deliveryType": "delivery",
+      "address": "Lote 1a Rua Murici, Qd 4 lote 1 — Centro",
+      "neighborhood": "Centro",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 66.9,
+      "total": 66.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#048] Temakis Tradicionais & Especiais • Supremo de camarão, cebolinha, tarê, alho-poró e gergelim",
+          "qty": 1,
+          "price": 66.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4026",
       "createdAt": "2026-12-29T23:17:24.729Z",
       "customerName": "LUIZ CARLOS V SILVA",
@@ -3397,54 +3419,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-6605",
-      "createdAt": "2026-11-26T23:03:05.611Z",
-      "customerName": "Nayara Neves",
-      "customerPhone": "62982281157",
-      "deliveryType": "delivery",
-      "address": "RUA DO JOAO DE BARRO, 58 — Estância paraiso",
-      "neighborhood": "Estância paraiso",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 128.7,
-      "total": 130.7,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#091] Uramakis Tradicionais • Uramaki Salmão",
-          "qty": 1,
-          "price": 45.9,
-          "option": null
-        },
-        {
-          "name": "[#069] Hot Rolls • Hot Roll Philadelphia",
-          "qty": 1,
-          "price": 46.9,
-          "option": null
-        },
-        {
-          "name": "[#077] Joys Tradicionais (Sem Arroz) • Joy Maçaricado com tarê",
-          "qty": 1,
-          "price": 35.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-9181",
-      "createdAt": "2026-12-29T23:19:06.773Z",
-      "sessionId": "sess_1798586345898",
-      "customerName": "Edavldo jr",
-      "customerPhone": "62992706015",
-      "subtotal": 66.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Temakis Tradicionais & Especiais • Supremo de camarão, cebolinha, tarê, alho-poró e gergelim",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-4892",
       "createdAt": "2026-12-29T00:43:34.511Z",
@@ -3732,5 +3709,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T23:19:06.773Z"
+  "lastUpdated": "2026-12-29T23:19:24.282Z"
 }
