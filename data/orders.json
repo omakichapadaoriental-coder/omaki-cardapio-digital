@@ -3411,6 +3411,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5989",
+      "createdAt": "2026-12-29T22:27:20.010Z",
+      "sessionId": "sess_1798583239216",
+      "customerName": "Sandeesh",
+      "customerPhone": "61993451414",
+      "subtotal": 74.9,
+      "itemsCount": 3,
+      "itemsSummary": "1x Yakisoba Tradicional (400g) • Misto (carne e frango), 2x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-4892",
       "createdAt": "2026-12-29T00:43:34.511Z",
       "sessionId": "sess_1798505012058",
@@ -3697,5 +3708,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T00:43:34.511Z"
+  "lastUpdated": "2026-12-29T22:27:20.010Z"
 }
