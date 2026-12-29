@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-7458",
+      "createdAt": "2026-12-29T22:33:09.643Z",
+      "customerName": "Sandeesh",
+      "customerPhone": "61993451414",
+      "deliveryType": "delivery",
+      "address": "Rua das mangabeiras quadra 07 lote 08, Quadra 07 lote 08 — Setor planalto",
+      "neighborhood": "Setor planalto",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 111.80000000000001,
+      "total": 113.80000000000001,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#141] Yakisoba Tradicional (400g) • Misto (carne e frango)",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 2,
+          "price": 8,
+          "option": null
+        },
+        {
+          "name": "[#073] Joys Tradicionais (Sem Arroz) • Joy Geléia de pimenta",
+          "qty": 1,
+          "price": 36.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6890",
       "createdAt": "2026-12-29T22:27:55.306Z",
       "customerName": "Sandeesh",
@@ -3385,28 +3419,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4077",
-      "createdAt": "2026-11-24T00:50:44.724Z",
-      "customerName": "Alef",
-      "customerPhone": "62999826403",
-      "deliveryType": "delivery",
-      "address": "Rua arcenia de Faria, 52 — Centro",
-      "neighborhood": "Centro",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 132,
-      "total": 136,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#177] Combo Omaki - 40 peças",
-          "qty": 1,
-          "price": 132,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3697,5 +3709,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-29T22:27:55.306Z"
+  "lastUpdated": "2026-12-29T22:33:09.643Z"
 }
