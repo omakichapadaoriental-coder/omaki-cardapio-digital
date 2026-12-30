@@ -3411,6 +3411,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1071",
+      "createdAt": "2026-12-30T22:03:24.952Z",
+      "sessionId": "sess_1798668204122",
+      "customerName": "Stephanie",
+      "customerPhone": "62994860115",
+      "subtotal": 118,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Chapada - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8094",
       "createdAt": "2026-12-30T00:07:18.068Z",
       "sessionId": "sess_1798589236767",
@@ -3708,5 +3719,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-30T01:26:00.116Z"
+  "lastUpdated": "2026-12-30T22:03:24.952Z"
 }
