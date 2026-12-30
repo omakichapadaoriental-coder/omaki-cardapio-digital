@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-2703",
+      "createdAt": "2026-12-30T23:12:04.721Z",
+      "customerName": "MARLENE SEVERO DOS REIS",
+      "customerPhone": "62999945128",
+      "deliveryType": "delivery",
+      "address": "Rua tamboril, Quadra 05 lote 11 — Setor Planalto",
+      "neighborhood": "Setor Planalto",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 129.9,
+      "total": 133.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#115] Combo Salmão - 30 Peças",
+          "qty": 1,
+          "price": 129.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6687",
       "createdAt": "2026-12-30T22:03:35.933Z",
       "customerName": "Stephanie",
@@ -3379,42 +3401,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9502",
-      "createdAt": "2026-11-27T21:38:04.995Z",
-      "customerName": "Gustavo Pimenta",
-      "customerPhone": "62996538496",
-      "deliveryType": "delivery",
-      "address": "Rua dos lírios 10, 20 — Eldorado",
-      "neighborhood": "Eldorado",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 132,
-      "total": 136,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#177] Combo Omaki - 40 peças",
-          "qty": 1,
-          "price": 132,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-4137",
-      "createdAt": "2026-12-30T23:06:41.363Z",
-      "sessionId": "sess_1798672000866",
-      "customerName": "MARLENE SEVERO DOS REIS",
-      "customerPhone": "62999945128",
-      "subtotal": 129.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Salmão - 30 Peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3724,5 +3713,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-30T23:06:41.363Z"
+  "lastUpdated": "2026-12-30T23:12:04.721Z"
 }
