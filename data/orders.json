@@ -3405,6 +3405,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-8696",
+      "createdAt": "2026-12-30T23:06:24.939Z",
+      "sessionId": "sess_1798671984154",
+      "customerName": "MARLENE SEVERO DOS REIS",
+      "customerPhone": "62998577906",
+      "subtotal": 129.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo Salmão - 30 Peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8094",
       "createdAt": "2026-12-30T00:07:18.068Z",
       "sessionId": "sess_1798589236767",
@@ -3702,5 +3713,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-30T22:03:35.933Z"
+  "lastUpdated": "2026-12-30T23:06:24.939Z"
 }
