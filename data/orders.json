@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-4068",
+      "createdAt": "2026-12-31T21:48:11.162Z",
+      "customerName": "Eneline Gouveia",
+      "customerPhone": "81996397391",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 248.8,
+      "total": 252.8,
+      "notes": "Vamos passar para buscar por volta das 22:00. Estamos saindo de Brasilia agora",
+      "items": [
+        {
+          "name": "[#005] Guioza",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        },
+        {
+          "name": "[#007] Tatakis Especiais • Tataki Imperial",
+          "qty": 1,
+          "price": 64.9,
+          "option": null
+        },
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4483",
       "createdAt": "2026-12-31T20:53:31.607Z",
       "customerName": "Teste",
@@ -3361,42 +3395,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-5657",
-      "createdAt": "2026-11-29T20:55:15.200Z",
-      "customerName": "LUIZ CARLOS V SILVA",
-      "customerPhone": "62996633382",
-      "deliveryType": "delivery",
-      "address": "Rua São Jorge Qd 54 LT 05, 54",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 58.9,
-      "total": 60.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#041] Uramaki elegância do oriente",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5813",
-      "createdAt": "2026-12-31T21:47:23.525Z",
-      "sessionId": "sess_1798753642731",
-      "customerName": "Eneline Gouveia",
-      "customerPhone": "81996397391",
-      "subtotal": 226.8,
-      "itemsCount": 3,
-      "itemsSummary": "1x Guioza, 1x Tatakis Especiais • Tataki Imperial, 1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3695,5 +3696,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T21:47:23.525Z"
+  "lastUpdated": "2026-12-31T21:48:11.162Z"
 }
