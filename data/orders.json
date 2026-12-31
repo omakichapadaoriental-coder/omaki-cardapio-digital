@@ -3375,6 +3375,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9916",
+      "createdAt": "2026-12-31T01:06:27.396Z",
+      "sessionId": "sess_1798679186623",
+      "customerName": "EMANNOELA COELHO BEZERRA CAMPELO",
+      "customerPhone": "85996357377",
+      "subtotal": 98.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Joys Tradicionais (Sem Arroz) • Joy Philadelphia, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3672,5 +3683,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T00:41:32.056Z"
+  "lastUpdated": "2026-12-31T01:06:27.396Z"
 }
