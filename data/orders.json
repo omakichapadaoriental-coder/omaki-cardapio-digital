@@ -3387,6 +3387,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5560",
+      "createdAt": "2026-12-31T20:53:29.272Z",
+      "sessionId": "sess_1798750408952",
+      "customerName": "Teste",
+      "customerPhone": "99999999999",
+      "subtotal": 57.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3684,5 +3695,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T01:09:06.412Z"
+  "lastUpdated": "2026-12-31T20:53:29.272Z"
 }
