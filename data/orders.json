@@ -3375,10 +3375,10 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-9916",
-      "createdAt": "2026-12-31T01:06:27.396Z",
-      "sessionId": "sess_1798679186623",
-      "customerName": "EMANNOELA COELHO BEZERRA CAMPELO",
+      "id": "ABN-5255",
+      "createdAt": "2026-12-31T01:06:44.889Z",
+      "sessionId": "sess_1798679204234",
+      "customerName": "Manu",
       "customerPhone": "85996357377",
       "subtotal": 98.8,
       "itemsCount": 3,
@@ -3683,5 +3683,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T01:06:27.396Z"
+  "lastUpdated": "2026-12-31T01:06:44.889Z"
 }
