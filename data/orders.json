@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4483",
+      "createdAt": "2026-12-31T20:53:31.607Z",
+      "customerName": "Teste",
+      "customerPhone": "99999999999",
+      "deliveryType": "delivery",
+      "address": "Tessste, 1 — Teste",
+      "neighborhood": "Teste",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 57.9,
+      "total": 59.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5859",
       "createdAt": "2026-12-31T01:09:06.412Z",
       "customerName": "Manu Coelho",
@@ -3361,42 +3383,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9593",
-      "createdAt": "2026-11-29T20:54:24.324Z",
-      "customerName": "LUIZ CARLOS V SILVA",
-      "customerPhone": "62996633382",
-      "deliveryType": "delivery",
-      "address": "Rua São Jorge Qd 54 LT 05, 54",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 58.9,
-      "total": 60.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#041] Uramaki elegância do oriente",
-          "qty": 1,
-          "price": 58.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5560",
-      "createdAt": "2026-12-31T20:53:29.272Z",
-      "sessionId": "sess_1798750408952",
-      "customerName": "Teste",
-      "customerPhone": "99999999999",
-      "subtotal": 57.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3695,5 +3684,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T20:53:29.272Z"
+  "lastUpdated": "2026-12-31T20:53:31.608Z"
 }
