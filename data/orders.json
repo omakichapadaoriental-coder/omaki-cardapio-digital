@@ -3387,6 +3387,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5813",
+      "createdAt": "2026-12-31T21:47:23.525Z",
+      "sessionId": "sess_1798753642731",
+      "customerName": "Eneline Gouveia",
+      "customerPhone": "81996397391",
+      "subtotal": 226.8,
+      "itemsCount": 3,
+      "itemsSummary": "1x Guioza, 1x Tatakis Especiais • Tataki Imperial, 1x Combo Chapada - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3684,5 +3695,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T20:53:31.608Z"
+  "lastUpdated": "2026-12-31T21:47:23.525Z"
 }
