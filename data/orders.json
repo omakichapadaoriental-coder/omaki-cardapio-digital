@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-3266",
+      "createdAt": "2026-12-31T23:41:57.433Z",
+      "customerName": "Kaylanny Severino Rodrigues",
+      "customerPhone": "62998556826",
+      "deliveryType": "delivery",
+      "address": "Rua Luiz Gonzaga, Q44 L13 — Novo horizonte",
+      "neighborhood": "Novo horizonte",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 118,
+      "total": 122,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#178] Combo Chapada - 40 peças",
+          "qty": 1,
+          "price": 118,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-6579",
       "createdAt": "2026-12-31T22:00:28.700Z",
       "customerName": "Ana paula Carvalhaes",
@@ -3367,42 +3389,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-2606",
-      "createdAt": "2026-11-29T22:08:43.689Z",
-      "customerName": "Jaqueline Orlando",
-      "customerPhone": "14998562569",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "Novo Horizonte",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 129.9,
-      "total": 133.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#115] Combo Salmão - 30 Peças",
-          "qty": 1,
-          "price": 129.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-5467",
-      "createdAt": "2026-12-31T23:41:49.445Z",
-      "sessionId": "sess_1798760508722",
-      "customerName": "Kaylanny Severino Rodrigues",
-      "customerPhone": "62998556826",
-      "subtotal": 118,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo Chapada - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3701,5 +3690,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T23:41:49.445Z"
+  "lastUpdated": "2026-12-31T23:41:57.433Z"
 }
