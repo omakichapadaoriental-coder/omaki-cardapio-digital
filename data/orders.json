@@ -3375,10 +3375,10 @@
   ],
   "abandonedCarts": [
     {
-      "id": "ABN-5255",
-      "createdAt": "2026-12-31T01:06:44.889Z",
-      "sessionId": "sess_1798679204234",
-      "customerName": "Manu",
+      "id": "ABN-1019",
+      "createdAt": "2026-12-31T01:06:50.546Z",
+      "sessionId": "sess_1798679210083",
+      "customerName": "Manu Coelho",
       "customerPhone": "85996357377",
       "subtotal": 98.8,
       "itemsCount": 3,
@@ -3683,5 +3683,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T01:06:44.889Z"
+  "lastUpdated": "2026-12-31T01:06:50.546Z"
 }
