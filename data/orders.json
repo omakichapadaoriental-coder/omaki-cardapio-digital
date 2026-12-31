@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-3470",
+      "createdAt": "2026-12-31T00:40:42.595Z",
+      "customerName": "Maria eduarda",
+      "customerPhone": "62991590692",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 107,
+      "total": 111,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#180] Combo do Guia - 30 peças",
+          "qty": 1,
+          "price": 107,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-2703",
       "createdAt": "2026-12-30T23:12:04.721Z",
       "customerName": "MARLENE SEVERO DOS REIS",
@@ -3379,28 +3401,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-1186",
-      "createdAt": "2026-11-28T00:01:13.353Z",
-      "customerName": "Leticia Albuquerque",
-      "customerPhone": "62991121563",
-      "deliveryType": "delivery",
-      "address": "Rua das samambaias, QUADRA 26 LOTE 2 — eldorado 3",
-      "neighborhood": "eldorado 3",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 127,
-      "total": 131,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#179] Combo Oriental - 36 peças",
-          "qty": 1,
-          "price": 119,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3570,17 +3570,6 @@
       "stepReached": "checkout"
     },
     {
-      "id": "ABN-6671",
-      "createdAt": "2026-12-31T00:40:34.153Z",
-      "sessionId": "sess_1798677633437",
-      "customerName": "Maria eduarda",
-      "customerPhone": "62991590692",
-      "subtotal": 107,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo do Guia - 30 peças",
-      "stepReached": "checkout"
-    },
-    {
       "id": "ABN-7416",
       "createdAt": "2026-12-11T23:12:05.786Z",
       "sessionId": "sess_1797030725115",
@@ -3713,5 +3702,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T00:40:34.153Z"
+  "lastUpdated": "2026-12-31T00:40:42.595Z"
 }
