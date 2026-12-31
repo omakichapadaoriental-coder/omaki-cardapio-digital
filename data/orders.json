@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-6579",
+      "createdAt": "2026-12-31T22:00:28.700Z",
+      "customerName": "Ana paula Carvalhaes",
+      "customerPhone": "62998880652",
+      "deliveryType": "delivery",
+      "address": "Rua das guarirobas quadra 11 lote 6 rua 07, 1014 QD11 LT06 — Cidade alta",
+      "neighborhood": "Cidade alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 66.9,
+      "total": 66.9,
+      "notes": "Nao quero gergilin",
+      "items": [
+        {
+          "name": "[#049] Temakis Tradicionais & Especiais • Supremo de camarão imperial, cebolinha, tarê, alho-poró e gergelim",
+          "qty": 1,
+          "price": 66.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-4068",
       "createdAt": "2026-12-31T21:48:11.162Z",
       "customerName": "Eneline Gouveia",
@@ -3367,34 +3389,6 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4073",
-      "createdAt": "2026-11-29T21:15:48.613Z",
-      "customerName": "LUIZ CARLOS V SILVA",
-      "customerPhone": "62996633382",
-      "deliveryType": "delivery",
-      "address": "Rua São Jorge Qd 54 LT 05, 54 — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Dinheiro",
-      "changeFor": "",
-      "subtotal": 88.8,
-      "total": 90.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#026] Gunkans • Gunkan Furikake",
-          "qty": 1,
-          "price": 39.9,
-          "option": null
-        },
-        {
-          "name": "[#053] Temakis Tradicionais & Especiais • Salmão, Camarão e Cebolinha",
-          "qty": 1,
-          "price": 48.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
@@ -3696,5 +3690,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T21:48:11.162Z"
+  "lastUpdated": "2026-12-31T22:00:28.700Z"
 }
