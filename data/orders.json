@@ -1,6 +1,40 @@
 {
   "orders": [
     {
+      "id": "OMK-5859",
+      "createdAt": "2026-12-31T01:09:06.412Z",
+      "customerName": "Manu Coelho",
+      "customerPhone": "85996357377",
+      "deliveryType": "delivery",
+      "address": "Rua da palha, Qd. 10 LT.1A — Alto paraíso",
+      "neighborhood": "Alto paraíso",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 98.8,
+      "total": 100.8,
+      "notes": "Wasab e shoyu light",
+      "items": [
+        {
+          "name": "[#043] Uramaki salmão, azeite trufado limão siciliano e flor de sal",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#078] Joys Tradicionais (Sem Arroz) • Joy Philadelphia",
+          "qty": 1,
+          "price": 32.9,
+          "option": null
+        },
+        {
+          "name": "[#162] Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
+          "qty": 1,
+          "price": 8,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-5428",
       "createdAt": "2026-12-31T00:41:32.056Z",
       "customerName": "Maria Eduarda",
@@ -3349,42 +3383,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-4313",
-      "createdAt": "2026-11-28T22:32:26.904Z",
-      "customerName": "Cristiane da Paixão Fraga",
-      "customerPhone": "62998615605",
-      "deliveryType": "delivery",
-      "address": "Rua 12 de dezembro. S/N, Quadra 61 lote 01 — Paraisinho",
-      "neighborhood": "Paraisinho",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 118,
-      "total": 122,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#178] Combo Chapada - 40 peças",
-          "qty": 1,
-          "price": 118,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1019",
-      "createdAt": "2026-12-31T01:06:50.546Z",
-      "sessionId": "sess_1798679210083",
-      "customerName": "Manu Coelho",
-      "customerPhone": "85996357377",
-      "subtotal": 98.8,
-      "itemsCount": 3,
-      "itemsSummary": "1x Uramaki salmão, azeite trufado limão siciliano e flor de sal, 1x Joys Tradicionais (Sem Arroz) • Joy Philadelphia, 1x Refrigerantes, Águas & Energético • Coca-Cola Zero 310ml",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3683,5 +3684,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T01:06:50.546Z"
+  "lastUpdated": "2026-12-31T01:09:06.412Z"
 }
