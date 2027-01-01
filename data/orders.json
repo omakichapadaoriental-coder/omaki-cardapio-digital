@@ -3393,6 +3393,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-5199",
+      "createdAt": "2027-01-01T21:19:32.551Z",
+      "sessionId": "sess_1798838371881",
+      "customerName": "ANGELA ELIZABETH SUZANETH ALVES DOS SANTOS",
+      "customerPhone": "66996118127",
+      "subtotal": 217.8,
+      "itemsCount": 2,
+      "itemsSummary": "1x Ceviches Tradicionais • Ceviche de Salmão, 1x Combo 4 - 35 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3690,5 +3701,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T01:04:02.031Z"
+  "lastUpdated": "2027-01-01T21:19:32.551Z"
 }
