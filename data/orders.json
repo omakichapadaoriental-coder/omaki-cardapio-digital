@@ -3381,6 +3381,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1729",
+      "createdAt": "2027-01-01T01:03:21.707Z",
+      "sessionId": "sess_1798765401128",
+      "customerName": "EDSON LIMA BANDEIRA",
+      "customerPhone": "73999879626",
+      "subtotal": 203.6,
+      "itemsCount": 4,
+      "itemsSummary": "1x Guioza, 1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Hot Rolls • Hot Roll Camarão, 1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3678,5 +3689,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T00:04:04.999Z"
+  "lastUpdated": "2027-01-01T01:03:21.707Z"
 }
