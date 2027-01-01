@@ -3405,6 +3405,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1664",
+      "createdAt": "2027-01-01T22:55:49.902Z",
+      "sessionId": "sess_1798844148954",
+      "customerName": "EDSON LIMA BANDEIRA",
+      "customerPhone": "73999879626",
+      "subtotal": 166.70000000000002,
+      "itemsCount": 3,
+      "itemsSummary": "1x Monte seu Poke (300g) • Poke Tártare de salmão com Philadelphia, 1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Temakis Tradicionais & Especiais • Hot Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3702,5 +3713,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T21:22:27.838Z"
+  "lastUpdated": "2027-01-01T22:55:49.902Z"
 }
