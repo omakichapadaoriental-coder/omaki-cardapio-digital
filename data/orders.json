@@ -3393,6 +3393,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-9624",
+      "createdAt": "2027-01-01T21:21:53.626Z",
+      "sessionId": "sess_1798838513074",
+      "customerName": "Flavia Gonçalves Teixeira do nascimento",
+      "customerPhone": "62998241855",
+      "subtotal": 134.7,
+      "itemsCount": 3,
+      "itemsSummary": "1x Gunkans • Gunkan Cebolinha, 1x Hot Rolls • Hot Roll Philadelphia, 1x Temakis Tradicionais & Especiais • Hot Philadelphia",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-5199",
       "createdAt": "2027-01-01T21:19:32.551Z",
       "sessionId": "sess_1798838371881",
@@ -3701,5 +3712,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T21:19:32.551Z"
+  "lastUpdated": "2027-01-01T21:21:53.626Z"
 }
