@@ -3393,6 +3393,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1371",
+      "createdAt": "2027-01-01T00:00:35.127Z",
+      "sessionId": "sess_1798761634155",
+      "customerName": "Dani Gomes",
+      "customerPhone": "062999719249",
+      "subtotal": 205.9,
+      "itemsCount": 1,
+      "itemsSummary": "1x Combo 5 - 40 peças",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3690,5 +3701,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2026-12-31T23:41:57.433Z"
+  "lastUpdated": "2027-01-01T00:00:35.127Z"
 }
