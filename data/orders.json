@@ -1,6 +1,28 @@
 {
   "orders": [
     {
+      "id": "OMK-4102",
+      "createdAt": "2027-01-01T00:01:38.104Z",
+      "customerName": "Dani Gomes",
+      "customerPhone": "062999719249",
+      "deliveryType": "delivery",
+      "address": "Rua dos araticuns, Quadra 2 lote 4 — Setor cidade alta",
+      "neighborhood": "Setor cidade alta",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 205.9,
+      "total": 209.9,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#059] Combo 5 - 40 peças",
+          "qty": 1,
+          "price": 205.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-3266",
       "createdAt": "2026-12-31T23:41:57.433Z",
       "customerName": "Kaylanny Severino Rodrigues",
@@ -3367,42 +3389,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9888",
-      "createdAt": "2026-11-29T23:10:21.726Z",
-      "customerName": "KATIELLY NASCIMENTO SOARES CARDOSO",
-      "customerPhone": "62999687881",
-      "deliveryType": "takeaway",
-      "address": "",
-      "neighborhood": "",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 51.9,
-      "total": 51.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
-          "qty": 1,
-          "price": 51.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1371",
-      "createdAt": "2027-01-01T00:00:35.127Z",
-      "sessionId": "sess_1798761634155",
-      "customerName": "Dani Gomes",
-      "customerPhone": "062999719249",
-      "subtotal": 205.9,
-      "itemsCount": 1,
-      "itemsSummary": "1x Combo 5 - 40 peças",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3701,5 +3690,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T00:00:35.127Z"
+  "lastUpdated": "2027-01-01T00:01:38.104Z"
 }
