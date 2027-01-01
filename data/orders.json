@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-8055",
+      "createdAt": "2027-01-01T01:04:02.030Z",
+      "customerName": "EDSON LIMA BANDEIRA",
+      "customerPhone": "73999879626",
+      "deliveryType": "delivery",
+      "address": "Paraisinho, Quadra 66 — Paraisinho",
+      "neighborhood": "Paraisinho",
+      "paymentMethod": "Pix",
+      "changeFor": "",
+      "subtotal": 212.6,
+      "total": 214.6,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#005] Guioza",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        },
+        {
+          "name": "[#051] Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio",
+          "qty": 1,
+          "price": 51.9,
+          "option": null
+        },
+        {
+          "name": "[#067] Hot Rolls • Hot Roll Camarão",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#062] Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
+          "qty": 1,
+          "price": 58.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-7278",
       "createdAt": "2027-01-01T00:04:04.999Z",
       "customerName": "Dani Gomes",
@@ -3349,48 +3389,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-8238",
-      "createdAt": "2026-11-30T21:53:47.965Z",
-      "customerName": "Izabelle Barros",
-      "customerPhone": "18997765679",
-      "deliveryType": "delivery",
-      "address": "Rua Arsenia de Faria, 90 , quadra 01, lote 10 — Centro",
-      "neighborhood": "Centro",
-      "paymentMethod": "Cartão de Crédito",
-      "changeFor": "",
-      "subtotal": 104.8,
-      "total": 104.8,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
-          "qty": 1,
-          "price": 57.9,
-          "option": null
-        },
-        {
-          "name": "[#090] Uramakis Tradicionais • Uramaki Camarão",
-          "qty": 1,
-          "price": 46.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1729",
-      "createdAt": "2027-01-01T01:03:21.707Z",
-      "sessionId": "sess_1798765401128",
-      "customerName": "EDSON LIMA BANDEIRA",
-      "customerPhone": "73999879626",
-      "subtotal": 203.6,
-      "itemsCount": 4,
-      "itemsSummary": "1x Guioza, 1x Temakis Tradicionais & Especiais • Hot Philadelphia empanado por fora e cortado ao meio, 1x Hot Rolls • Hot Roll Camarão, 1x Big Hot • Big Hot Misto Salmão e Camarão Imperial, Philadelphia, tarê, cebolinha e gergelim",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3689,5 +3690,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T01:03:21.707Z"
+  "lastUpdated": "2027-01-01T01:04:02.031Z"
 }
