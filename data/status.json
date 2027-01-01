@@ -1,9 +1,9 @@
 {
-  "deliveryActive": true,
-  "manualDeliveryOverride": null,
-  "deliveryClosedReason": "",
+  "deliveryActive": false,
+  "manualDeliveryOverride": false,
+  "deliveryClosedReason": "Pausado pelo Caixa",
   "soldOutIds": [],
   "itemOverrides": {},
   "customItems": [],
-  "lastUpdated": "2026-11-03T21:47:42.035Z"
+  "lastUpdated": "2027-01-01T21:59:29.808Z"
 }
