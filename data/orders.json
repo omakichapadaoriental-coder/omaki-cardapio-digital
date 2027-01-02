@@ -1,6 +1,46 @@
 {
   "orders": [
     {
+      "id": "OMK-4957",
+      "createdAt": "2027-01-02T01:41:06.508Z",
+      "customerName": "JOSE OTALIBAS ROCHA FILho",
+      "customerPhone": "85986050179",
+      "deliveryType": "takeaway",
+      "address": "",
+      "neighborhood": "",
+      "paymentMethod": "Cartão de Crédito",
+      "changeFor": "",
+      "subtotal": 190.6,
+      "total": 192.6,
+      "notes": "",
+      "items": [
+        {
+          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
+          "qty": 1,
+          "price": 57.9,
+          "option": null
+        },
+        {
+          "name": "[#028] Gunkans • Gunkan Alho-poró",
+          "qty": 1,
+          "price": 39.9,
+          "option": null
+        },
+        {
+          "name": "[#067] Hot Rolls • Hot Roll Camarão",
+          "qty": 1,
+          "price": 48.9,
+          "option": null
+        },
+        {
+          "name": "[#083] Joy Ebi Fry • Joy Ebi Fry Camarão com azeite, limão, shoyu, furikake e cebolinha",
+          "qty": 1,
+          "price": 43.9,
+          "option": null
+        }
+      ]
+    },
+    {
       "id": "OMK-9803",
       "createdAt": "2027-01-01T22:56:07.690Z",
       "customerName": "EDSON LIMA BANDEIRA",
@@ -3367,48 +3407,9 @@
           "option": null
         }
       ]
-    },
-    {
-      "id": "OMK-9055",
-      "createdAt": "2026-12-01T00:00:29.611Z",
-      "customerName": "Pedro Henrique",
-      "customerPhone": "61992658503",
-      "deliveryType": "delivery",
-      "address": "Rua Leozino Bernardes, Casa 435 Quadra 46 Lote 13 — Novo Horizonte",
-      "neighborhood": "Novo Horizonte",
-      "paymentMethod": "Pix",
-      "changeFor": "",
-      "subtotal": 175.9,
-      "total": 179.9,
-      "notes": "",
-      "items": [
-        {
-          "name": "[#178] Combo Chapada - 40 peças",
-          "qty": 1,
-          "price": 118,
-          "option": null
-        },
-        {
-          "name": "[#045] Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim",
-          "qty": 1,
-          "price": 57.9,
-          "option": null
-        }
-      ]
     }
   ],
   "abandonedCarts": [
-    {
-      "id": "ABN-1334",
-      "createdAt": "2027-01-02T01:41:03.590Z",
-      "sessionId": "sess_1798854062919",
-      "customerName": "JOSE OTALIBAS ROCHA FILho",
-      "customerPhone": "85986050179",
-      "subtotal": 190.6,
-      "itemsCount": 4,
-      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Gunkans • Gunkan Alho-poró, 1x Hot Rolls • Hot Roll Camarão, 1x Joy Ebi Fry • Joy Ebi Fry Camarão com azeite, limão, shoyu, furikake e cebolinha",
-      "stepReached": "checkout"
-    },
     {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
@@ -3707,5 +3708,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-02T01:41:03.590Z"
+  "lastUpdated": "2027-01-02T01:41:06.508Z"
 }
