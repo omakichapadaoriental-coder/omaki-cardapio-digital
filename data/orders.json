@@ -3399,6 +3399,17 @@
   ],
   "abandonedCarts": [
     {
+      "id": "ABN-1334",
+      "createdAt": "2027-01-02T01:41:03.590Z",
+      "sessionId": "sess_1798854062919",
+      "customerName": "JOSE OTALIBAS ROCHA FILho",
+      "customerPhone": "85986050179",
+      "subtotal": 190.6,
+      "itemsCount": 4,
+      "itemsSummary": "1x Uramaki Ebi avocado, salmão, tarê, molho de ostra, cebolinha e gergelim, 1x Gunkans • Gunkan Alho-poró, 1x Hot Rolls • Hot Roll Camarão, 1x Joy Ebi Fry • Joy Ebi Fry Camarão com azeite, limão, shoyu, furikake e cebolinha",
+      "stepReached": "checkout"
+    },
+    {
       "id": "ABN-8696",
       "createdAt": "2026-12-30T23:06:24.939Z",
       "sessionId": "sess_1798671984154",
@@ -3696,5 +3707,5 @@
       "stepReached": "checkout"
     }
   ],
-  "lastUpdated": "2027-01-01T22:56:07.690Z"
+  "lastUpdated": "2027-01-02T01:41:03.590Z"
 }
